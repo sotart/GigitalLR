@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 01 [家宽级] 2.3MB/s 1059ms
+- name: 🇹🇭 01 [家宽级] 2.1MB/s 1127ms
   server: 130.94.25.12
   port: 443
   udp: true
@@ -21,12 +21,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 01 [家宽级] 2.3MB/s 1059ms
+  - 🇹🇭 01 [家宽级] 2.1MB/s 1127ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 01 [家宽级] 2.3MB/s 1059ms
+  - 🇹🇭 01 [家宽级] 2.1MB/s 1127ms
 rules:
 - MATCH,PROXIES

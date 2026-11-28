@@ -4,26 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 01 [家宽级] 12.3MB/s 13890ms",
-      "server": "8.209.117.187",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "type": "vmess",
+      "tag": "🇸🇬 01 [家宽级] 0.6MB/s 4802ms",
+      "server": "195.133.135.238",
+      "server_port": 10086,
+      "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
+      "security": "auto"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 01 [家宽级] 12.3MB/s 13890ms"
+        "🇸🇬 01 [家宽级] 0.6MB/s 4802ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 01 [家宽级] 12.3MB/s 13890ms"
+        "🇸🇬 01 [家宽级] 0.6MB/s 4802ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
