@@ -4,46 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇩🇪 01 [家宽级] 4.9MB/s 213ms",
-      "server": "172.64.88.98",
-      "server_port": 443,
-      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
-      "tls": {
-        "enabled": true,
-        "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
-        "insecure": true,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome",
-        "headers": {
-          "Host": "1v5Vp5jsQ611A5dsm.PAges.dEV"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇩🇪 02 [家宽级] 5.8MB/s 928ms",
-      "server": "47.254.170.95",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 03 [家宽级] 5.4MB/s 2419ms",
-      "server": "47.254.128.109",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "tag": "🇰🇷 01 [家宽级] 65.5MB/s 724ms",
+      "server": "211.233.33.228",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "qpowi_vip_tunnel_2026_secure"
     },
     {
       "type": "vless",
-      "tag": "🇮🇩 04 [家宽级] 2.1MB/s 1210ms",
+      "tag": "🇮🇩 02 [家宽级] 2.4MB/s 952ms",
       "server": "130.94.95.126",
       "server_port": 443,
       "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
@@ -62,28 +32,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 05 [家宽级] 2.0MB/s 1263ms",
-      "server": "130.94.25.12",
-      "server_port": 443,
-      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
-      "tls": {
-        "enabled": true,
-        "server_name": "navi.bankrate.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
-          "short_id": "2da72ce6"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇰🇷 06 [家宽级] 1.0MB/s 1048ms",
+      "tag": "🇰🇷 03 [家宽级] 0.5MB/s 671ms",
       "server": "49.254.204.133",
       "server_port": 1774,
       "method": "aes-256-cfb",
@@ -91,19 +41,7 @@
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 07 [家宽级] 0.4MB/s 2089ms",
-      "server": "a54ge.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰 08 [家宽级] 0.3MB/s 1561ms",
+      "tag": "🇭🇰 04 [家宽级] 0.4MB/s 1583ms",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -114,32 +52,38 @@
       }
     },
     {
+      "type": "anytls",
+      "tag": "🇹🇼 05 [家宽级] 0.2MB/s 3189ms",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 01 [家宽级] 4.9MB/s 213ms",
-        "🇩🇪 02 [家宽级] 5.8MB/s 928ms",
-        "🇩🇪 03 [家宽级] 5.4MB/s 2419ms",
-        "🇮🇩 04 [家宽级] 2.1MB/s 1210ms",
-        "🇹🇭 05 [家宽级] 2.0MB/s 1263ms",
-        "🇰🇷 06 [家宽级] 1.0MB/s 1048ms",
-        "🇹🇼 07 [家宽级] 0.4MB/s 2089ms",
-        "🇭🇰 08 [家宽级] 0.3MB/s 1561ms"
+        "🇰🇷 01 [家宽级] 65.5MB/s 724ms",
+        "🇮🇩 02 [家宽级] 2.4MB/s 952ms",
+        "🇰🇷 03 [家宽级] 0.5MB/s 671ms",
+        "🇭🇰 04 [家宽级] 0.4MB/s 1583ms",
+        "🇹🇼 05 [家宽级] 0.2MB/s 3189ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 01 [家宽级] 4.9MB/s 213ms",
-        "🇩🇪 02 [家宽级] 5.8MB/s 928ms",
-        "🇩🇪 03 [家宽级] 5.4MB/s 2419ms",
-        "🇮🇩 04 [家宽级] 2.1MB/s 1210ms",
-        "🇹🇭 05 [家宽级] 2.0MB/s 1263ms",
-        "🇰🇷 06 [家宽级] 1.0MB/s 1048ms",
-        "🇹🇼 07 [家宽级] 0.4MB/s 2089ms",
-        "🇭🇰 08 [家宽级] 0.3MB/s 1561ms"
+        "🇰🇷 01 [家宽级] 65.5MB/s 724ms",
+        "🇮🇩 02 [家宽级] 2.4MB/s 952ms",
+        "🇰🇷 03 [家宽级] 0.5MB/s 671ms",
+        "🇭🇰 04 [家宽级] 0.4MB/s 1583ms",
+        "🇹🇼 05 [家宽级] 0.2MB/s 3189ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
