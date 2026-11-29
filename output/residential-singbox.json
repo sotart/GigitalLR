@@ -5,15 +5,54 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇰🇷 01 [家宽级] 65.5MB/s 724ms",
-      "server": "211.233.33.228",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "qpowi_vip_tunnel_2026_secure"
+      "tag": "🇩🇪 01 [家宽级] 4.6MB/s 638ms",
+      "server": "8.209.80.17",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "vless",
-      "tag": "🇮🇩 02 [家宽级] 2.4MB/s 952ms",
+      "tag": "🇹🇷 02 [家宽级] 10.1MB/s 960ms",
+      "server": "188.132.174.62",
+      "server_port": 42238,
+      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "transport": {
+        "type": "ws",
+        "path": "/websocket"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 03 [家宽级] 4.8MB/s 1019ms",
+      "server": "47.254.128.109",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 04 [家宽级] 2.9MB/s 1484ms",
+      "server": "5641sdds.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "images.ctfassets.net",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 05 [家宽级] 2.3MB/s 2799ms",
+      "server": "195.133.135.238",
+      "server_port": 10086,
+      "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
+      "security": "auto"
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇩 06 [家宽级] 2.2MB/s 1205ms",
       "server": "130.94.95.126",
       "server_port": 443,
       "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
@@ -32,28 +71,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 03 [家宽级] 0.5MB/s 671ms",
-      "server": "49.254.204.133",
-      "server_port": 1774,
-      "method": "aes-256-cfb",
-      "password": "1234!@#$"
-    },
-    {
       "type": "anytls",
-      "tag": "🇭🇰 04 [家宽级] 0.4MB/s 1583ms",
-      "server": "5641sdds.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 05 [家宽级] 0.2MB/s 3189ms",
+      "tag": "🇹🇼 07 [家宽级] 1.9MB/s 1519ms",
       "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -64,26 +83,40 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 08 [家宽级] 1.7MB/s 831ms",
+      "server": "49.254.204.133",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 01 [家宽级] 65.5MB/s 724ms",
-        "🇮🇩 02 [家宽级] 2.4MB/s 952ms",
-        "🇰🇷 03 [家宽级] 0.5MB/s 671ms",
-        "🇭🇰 04 [家宽级] 0.4MB/s 1583ms",
-        "🇹🇼 05 [家宽级] 0.2MB/s 3189ms"
+        "🇩🇪 01 [家宽级] 4.6MB/s 638ms",
+        "🇹🇷 02 [家宽级] 10.1MB/s 960ms",
+        "🇩🇪 03 [家宽级] 4.8MB/s 1019ms",
+        "🇭🇰 04 [家宽级] 2.9MB/s 1484ms",
+        "🇸🇬 05 [家宽级] 2.3MB/s 2799ms",
+        "🇮🇩 06 [家宽级] 2.2MB/s 1205ms",
+        "🇹🇼 07 [家宽级] 1.9MB/s 1519ms",
+        "🇰🇷 08 [家宽级] 1.7MB/s 831ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 01 [家宽级] 65.5MB/s 724ms",
-        "🇮🇩 02 [家宽级] 2.4MB/s 952ms",
-        "🇰🇷 03 [家宽级] 0.5MB/s 671ms",
-        "🇭🇰 04 [家宽级] 0.4MB/s 1583ms",
-        "🇹🇼 05 [家宽级] 0.2MB/s 3189ms"
+        "🇩🇪 01 [家宽级] 4.6MB/s 638ms",
+        "🇹🇷 02 [家宽级] 10.1MB/s 960ms",
+        "🇩🇪 03 [家宽级] 4.8MB/s 1019ms",
+        "🇭🇰 04 [家宽级] 2.9MB/s 1484ms",
+        "🇸🇬 05 [家宽级] 2.3MB/s 2799ms",
+        "🇮🇩 06 [家宽级] 2.2MB/s 1205ms",
+        "🇹🇼 07 [家宽级] 1.9MB/s 1519ms",
+        "🇰🇷 08 [家宽级] 1.7MB/s 831ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

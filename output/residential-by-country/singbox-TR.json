@@ -1,0 +1,42 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇹🇷 01 [家宽级] 10.1MB/s 960ms",
+      "server": "188.132.174.62",
+      "server_port": 42238,
+      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "transport": {
+        "type": "ws",
+        "path": "/websocket"
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇷 01 [家宽级] 10.1MB/s 960ms"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇷 01 [家宽级] 10.1MB/s 960ms"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
