@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇾 01 [家宽级] 3.1MB/s 1233ms
+- name: 🇨🇾 01 [家宽级] 1.6MB/s 1396ms
   server: 94.183.234.245
   port: 443
   udp: true
@@ -16,18 +16,18 @@ proxies:
     public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
     short-id: 7f1e29593aa94ad1
   servername: www.bing.com
-  client-fingerprint: qq
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇾 01 [家宽级] 3.1MB/s 1233ms
+  - 🇨🇾 01 [家宽级] 1.6MB/s 1396ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇾 01 [家宽级] 3.1MB/s 1233ms
+  - 🇨🇾 01 [家宽级] 1.6MB/s 1396ms
 rules:
 - MATCH,PROXIES
