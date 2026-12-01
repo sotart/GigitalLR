@@ -4,72 +4,491 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 01 [S级] 44.7MB/s 213ms
-  server: 37.19.198.244
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇺🇸 02 [S级] 15.8MB/s 294ms
-  server: 200.102.179.179
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇮🇱 03 [S级] 5.1MB/s 239ms
-  server: 185.95.231.156
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇺🇸 04 [S级] 8.1MB/s 319ms
+- name: 🇺🇸 01 [S级] 30.5MB/s 132ms
   server: 79.110.54.250
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇳🇱 05 [S级] 3.8MB/s 395ms
-  server: 51.158.206.80
-  port: 23576
+- name: 🇺🇸 02 [S级] 21.2MB/s 123ms
+  server: 129.146.77.248
+  port: 39495
+  udp: true
+  type: vmess
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 129.146.77.248
+- name: 🇺🇸 03 [S级] 7.8MB/s 211ms
+  server: 156.146.38.168
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸 04 [S级] 38.2MB/s 189ms
+  server: 18.144.176.31
+  port: 443
   udp: true
   type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  servername: www.amd.com
   client-fingerprint: chrome
+- name: 🇺🇸 05 [S级] 41.3MB/s 93ms
+  server: 198.44.36.240
+  port: 443
+  udp: true
+  type: vless
+  uuid: b8313816-3f2a-4b25-9b4c-8a7d5e2c1f90
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Y2SUCiQ1A_8rRNr922vBfXLghaFmjbnWGZcMXoSKKFo
+    short-id: 6ba85179e30d4fc2
+  servername: www.openssl.org
+  client-fingerprint: firefox
+- name: 🇺🇸 06 [S级] 7.6MB/s 232ms
+  server: 45.138.100.248
+  port: 10443
+  udp: true
+  type: vless
+  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
+- name: 🇨🇦 07 [S级] 4.9MB/s 312ms
+  server: 184.107.106.78
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇺🇸 08 [S级] 41.7MB/s 106ms
+  server: 172.233.142.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
+  tls: true
+  reality-opts:
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: 4206512a
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 09 [S级] 30.5MB/s 112ms
+  server: 172.235.49.52
+  port: 443
+  udp: true
+  type: vless
+  uuid: ff5fc681-8548-4621-87d1-6b123db48f64
+  tls: true
+  reality-opts:
+    public-key: Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE
+    short-id: 270d474c
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 10 [S级] 10.4MB/s 166ms
+  server: avgobeat.org
+  port: 443
+  udp: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: avgobeat.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /linkvws
+- name: 🇺🇸 11 [S级] 5.5MB/s 360ms
+  server: 37.19.198.244
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸 12 [S级] 31.5MB/s 123ms
+  server: 172.236.238.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: 10c27b32-441b-4e73-9987-33b66298ca50
+  tls: true
+  reality-opts:
+    public-key: pdd8WbKVyeQOAGdDTzBxRGdote46rGljB7ZSuUsTAhw
+    short-id: 2419337b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 13 [S级] 32.8MB/s 130ms
+  server: 172.233.129.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8d602a84-d258-4953-8ef7-d64afff2e879
+  tls: true
+  reality-opts:
+    public-key: 5UVOUoMBYxyWuF-FCbXoEt8LHFkj7iZqZOABlvyvXV8
+    short-id: 955c702b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 14 [S级] 9.3MB/s 140ms
+  server: 173.244.56.9
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇨🇦 15 [S级] 6.7MB/s 388ms
+  server: 51.222.12.127
+  port: 445
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: 🇺🇸 16 [S级] 33.8MB/s 157ms
+  server: 172.235.50.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  tls: true
+  reality-opts:
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 17 [S级] 35.5MB/s 195ms
+  server: 172.235.32.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 18 [S级] 24.4MB/s 207ms
+  server: 172.239.67.142
+  port: 443
+  udp: true
+  type: vless
+  uuid: b0d814b5-7232-4fe9-9ce9-e552c9abbae8
+  tls: true
+  reality-opts:
+    public-key: Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs
+    short-id: ba356a45
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 19 [S级] 4.7MB/s 362ms
+  server: 47.245.32.129
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇺🇸 20 [S级] 32.6MB/s 223ms
+  server: 172.233.139.212
+  port: 443
+  udp: true
+  type: vless
+  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
+  tls: true
+  reality-opts:
+    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
+    short-id: 7a87386b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 21 [S级] 30.6MB/s 235ms
+  server: 172.236.233.130
+  port: 443
+  udp: true
+  type: vless
+  uuid: a663dc28-28dc-4f97-9665-6ac215c8e567
+  tls: true
+  reality-opts:
+    public-key: 4wXbhUoSy9s9bGy9PaK18XVTTw3wXkBDjEusiMHaMB4
+    short-id: '53908445'
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 22 [S级] 48.6MB/s 258ms
+  server: 172.235.40.143
+  port: 443
+  udp: true
+  type: vless
+  uuid: 44fd6b93-9cc5-4ca1-9c2d-77a6497eaf7c
+  tls: true
+  reality-opts:
+    public-key: JbbnGIAzXawujJHGI4QWdKMGDi01uSjyasC3VhpMMQU
+    short-id: f0d46c7f
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 23 [S级] 4.4MB/s 333ms
+  server: 129.153.71.28
+  port: 28863
+  udp: true
+  type: vless
+  uuid: 7ec90e95-2de2-4e30-a647-e4a29c64f08f
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇺🇸 24 [S级] 7.0MB/s 387ms
+  server: 166.1.18.196
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: cg1c15.waimaojd.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c15.waimaojd.com
+- name: 🇺🇸 25 [S级] 7.8MB/s 399ms
+  server: 91.149.239.165
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: cg1c14.waimaojd.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c14.waimaojd.com
+- name: 🇺🇸 26 [S级] 14.7MB/s 299ms
+  server: 188.114.99.137
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 🇺🇸 27 [S级] 12.8MB/s 324ms
+  server: 172.236.241.130
+  port: 443
+  udp: true
+  type: vless
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  tls: true
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 28 [S级] 6.2MB/s 354ms
+  server: 172.236.227.60
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
+  tls: true
+  reality-opts:
+    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
+    short-id: 664c1530
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 29 [S级] 8.6MB/s 370ms
+  server: 167.88.63.37
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 30 [S级] 32.6MB/s 370ms
+  server: 172.235.53.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: 38ae2bc6-577c-4e0a-b49c-81c44a0b4383
+  tls: true
+  reality-opts:
+    public-key: YS1T3hKkZSWZBej5I1O2s3QQ-jf5JOAY24EZbp9faX8
+    short-id: 60e39a7e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 31 [S级] 3.5MB/s 184ms
+  server: 172.236.239.126
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
+  tls: true
+  reality-opts:
+    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
+    short-id: 357a37e1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 01 [S级] 44.7MB/s 213ms
-  - 🇺🇸 02 [S级] 15.8MB/s 294ms
-  - 🇮🇱 03 [S级] 5.1MB/s 239ms
-  - 🇺🇸 04 [S级] 8.1MB/s 319ms
-  - 🇳🇱 05 [S级] 3.8MB/s 395ms
+  - 🇺🇸 01 [S级] 30.5MB/s 132ms
+  - 🇺🇸 02 [S级] 21.2MB/s 123ms
+  - 🇺🇸 03 [S级] 7.8MB/s 211ms
+  - 🇺🇸 04 [S级] 38.2MB/s 189ms
+  - 🇺🇸 05 [S级] 41.3MB/s 93ms
+  - 🇺🇸 06 [S级] 7.6MB/s 232ms
+  - 🇨🇦 07 [S级] 4.9MB/s 312ms
+  - 🇺🇸 08 [S级] 41.7MB/s 106ms
+  - 🇺🇸 09 [S级] 30.5MB/s 112ms
+  - 🇺🇸 10 [S级] 10.4MB/s 166ms
+  - 🇺🇸 11 [S级] 5.5MB/s 360ms
+  - 🇺🇸 12 [S级] 31.5MB/s 123ms
+  - 🇺🇸 13 [S级] 32.8MB/s 130ms
+  - 🇺🇸 14 [S级] 9.3MB/s 140ms
+  - 🇨🇦 15 [S级] 6.7MB/s 388ms
+  - 🇺🇸 16 [S级] 33.8MB/s 157ms
+  - 🇺🇸 17 [S级] 35.5MB/s 195ms
+  - 🇺🇸 18 [S级] 24.4MB/s 207ms
+  - 🇯🇵 19 [S级] 4.7MB/s 362ms
+  - 🇺🇸 20 [S级] 32.6MB/s 223ms
+  - 🇺🇸 21 [S级] 30.6MB/s 235ms
+  - 🇺🇸 22 [S级] 48.6MB/s 258ms
+  - 🇯🇵 23 [S级] 4.4MB/s 333ms
+  - 🇺🇸 24 [S级] 7.0MB/s 387ms
+  - 🇺🇸 25 [S级] 7.8MB/s 399ms
+  - 🇺🇸 26 [S级] 14.7MB/s 299ms
+  - 🇺🇸 27 [S级] 12.8MB/s 324ms
+  - 🇺🇸 28 [S级] 6.2MB/s 354ms
+  - 🇺🇸 29 [S级] 8.6MB/s 370ms
+  - 🇺🇸 30 [S级] 32.6MB/s 370ms
+  - 🇺🇸 31 [S级] 3.5MB/s 184ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 01 [S级] 44.7MB/s 213ms
-  - 🇺🇸 02 [S级] 15.8MB/s 294ms
-  - 🇮🇱 03 [S级] 5.1MB/s 239ms
-  - 🇺🇸 04 [S级] 8.1MB/s 319ms
-  - 🇳🇱 05 [S级] 3.8MB/s 395ms
+  - 🇺🇸 01 [S级] 30.5MB/s 132ms
+  - 🇺🇸 02 [S级] 21.2MB/s 123ms
+  - 🇺🇸 03 [S级] 7.8MB/s 211ms
+  - 🇺🇸 04 [S级] 38.2MB/s 189ms
+  - 🇺🇸 05 [S级] 41.3MB/s 93ms
+  - 🇺🇸 06 [S级] 7.6MB/s 232ms
+  - 🇨🇦 07 [S级] 4.9MB/s 312ms
+  - 🇺🇸 08 [S级] 41.7MB/s 106ms
+  - 🇺🇸 09 [S级] 30.5MB/s 112ms
+  - 🇺🇸 10 [S级] 10.4MB/s 166ms
+  - 🇺🇸 11 [S级] 5.5MB/s 360ms
+  - 🇺🇸 12 [S级] 31.5MB/s 123ms
+  - 🇺🇸 13 [S级] 32.8MB/s 130ms
+  - 🇺🇸 14 [S级] 9.3MB/s 140ms
+  - 🇨🇦 15 [S级] 6.7MB/s 388ms
+  - 🇺🇸 16 [S级] 33.8MB/s 157ms
+  - 🇺🇸 17 [S级] 35.5MB/s 195ms
+  - 🇺🇸 18 [S级] 24.4MB/s 207ms
+  - 🇯🇵 19 [S级] 4.7MB/s 362ms
+  - 🇺🇸 20 [S级] 32.6MB/s 223ms
+  - 🇺🇸 21 [S级] 30.6MB/s 235ms
+  - 🇺🇸 22 [S级] 48.6MB/s 258ms
+  - 🇯🇵 23 [S级] 4.4MB/s 333ms
+  - 🇺🇸 24 [S级] 7.0MB/s 387ms
+  - 🇺🇸 25 [S级] 7.8MB/s 399ms
+  - 🇺🇸 26 [S级] 14.7MB/s 299ms
+  - 🇺🇸 27 [S级] 12.8MB/s 324ms
+  - 🇺🇸 28 [S级] 6.2MB/s 354ms
+  - 🇺🇸 29 [S级] 8.6MB/s 370ms
+  - 🇺🇸 30 [S级] 32.6MB/s 370ms
+  - 🇺🇸 31 [S级] 3.5MB/s 184ms
 rules:
 - MATCH,PROXIES

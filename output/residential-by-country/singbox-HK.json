@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
+      "type": "hysteria2",
+      "tag": "🇭🇰 01 [家宽级] 3.3MB/s 978ms",
+      "server": "aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "526a1128-7487-11ee-9bca-f23c913c8d2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "anytls",
-      "tag": "🇭🇰 01 [家宽级] 2.0MB/s 1711ms",
+      "tag": "🇭🇰 02 [家宽级] 1.9MB/s 1279ms",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -16,18 +28,34 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇭🇰 03 [家宽级] 0.2MB/s 2984ms",
+      "server": "quick.634570.xyz",
+      "server_port": 34567,
+      "password": "alvin9999.com",
+      "tls": {
+        "enabled": true,
+        "server_name": "quick.634570.xyz",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 01 [家宽级] 2.0MB/s 1711ms"
+        "🇭🇰 01 [家宽级] 3.3MB/s 978ms",
+        "🇭🇰 02 [家宽级] 1.9MB/s 1279ms",
+        "🇭🇰 03 [家宽级] 0.2MB/s 2984ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 01 [家宽级] 2.0MB/s 1711ms"
+        "🇭🇰 01 [家宽级] 3.3MB/s 978ms",
+        "🇭🇰 02 [家宽级] 1.9MB/s 1279ms",
+        "🇭🇰 03 [家宽级] 0.2MB/s 2984ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

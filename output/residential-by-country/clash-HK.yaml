@@ -4,7 +4,15 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 01 [家宽级] 2.0MB/s 1711ms
+- name: 🇭🇰 01 [家宽级] 3.3MB/s 978ms
+  server: aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 526a1128-7487-11ee-9bca-f23c913c8d2b
+  sni: aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 02 [家宽级] 1.9MB/s 1279ms
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -12,17 +20,29 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
+- name: 🇭🇰 03 [家宽级] 0.2MB/s 2984ms
+  server: quick.634570.xyz
+  port: 34567
+  udp: true
+  type: hysteria2
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 01 [家宽级] 2.0MB/s 1711ms
+  - 🇭🇰 01 [家宽级] 3.3MB/s 978ms
+  - 🇭🇰 02 [家宽级] 1.9MB/s 1279ms
+  - 🇭🇰 03 [家宽级] 0.2MB/s 2984ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 01 [家宽级] 2.0MB/s 1711ms
+  - 🇭🇰 01 [家宽级] 3.3MB/s 978ms
+  - 🇭🇰 02 [家宽级] 1.9MB/s 1279ms
+  - 🇭🇰 03 [家宽级] 0.2MB/s 2984ms
 rules:
 - MATCH,PROXIES
