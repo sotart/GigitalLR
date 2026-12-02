@@ -4,24 +4,32 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 01 [家宽级] 0.3MB/s 885ms
-  server: 49.254.204.133
-  port: 1774
+- name: 🇰🇷 01 [家宽级] 63.1MB/s 10717ms
+  server: 188.114.97.1
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
+  type: vless
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  tls: true
+  servername: orc.a56.me
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 01 [家宽级] 0.3MB/s 885ms
+  - 🇰🇷 01 [家宽级] 63.1MB/s 10717ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 01 [家宽级] 0.3MB/s 885ms
+  - 🇰🇷 01 [家宽级] 63.1MB/s 10717ms
 rules:
 - MATCH,PROXIES

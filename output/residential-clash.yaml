@@ -4,57 +4,46 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 01 [家宽级] 57.4MB/s 3328ms
-  server: 217.116.172.94
-  port: 39003
+- name: 🇺🇸 01 [家宽级] 7.1MB/s 400ms
+  server: 12.217.32.106
+  port: 443
   udp: true
-  type: hysteria2
-  password: 94262efe-135e-4b79-ba5a-bd8ba221e47c
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇩🇪 02 [家宽级] 7.1MB/s 846ms
-  server: 172.64.88.98
+  type: trojan
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  sni: a7x2a06a22.boredgamings.xyz
+  skip-cert-verify: false
+- name: 🇰🇷 02 [家宽级] 63.1MB/s 10717ms
+  server: 188.114.97.1
   port: 443
   udp: true
   type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  servername: orc.a56.me
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    path: /cdnws
     headers:
-      Host: 1v5vp5jsq611a5dsm.pages.dev
-- name: 🇩🇪 03 [家宽级] 4.2MB/s 686ms
-  server: 47.245.173.25
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇭🇰 04 [家宽级] 3.3MB/s 978ms
-  server: aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com
+      Host: orc.a56.me
+- name: 🇭🇰 03 [家宽级] 7.8MB/s 1010ms
+  server: 451a76ad-tpneo0-tw661e-1isea.nw4.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: 526a1128-7487-11ee-9bca-f23c913c8d2b
-  sni: aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇮🇩 05 [家宽级] 2.8MB/s 898ms
-  server: 130.94.95.126
+  password: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
+  sni: 451a76ad-tpneo0-tw661e-1isea.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 04 [家宽级] 4.8MB/s 866ms
+  server: 42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com
   port: 443
   udp: true
-  type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  tls: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-- name: 🇭🇰 06 [家宽级] 1.9MB/s 1279ms
+  type: hysteria2
+  password: 203d1d64-3313-11ed-bb74-f23c9164ca5d
+  sni: 42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 05 [家宽级] 1.5MB/s 1508ms
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -62,46 +51,55 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇰🇷 07 [家宽级] 0.3MB/s 885ms
-  server: 49.254.204.133
-  port: 1774
+- name: 🇭🇰 06 [家宽级] 1.4MB/s 1621ms
+  server: ibsdsf.df6h451rh.xin
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇭🇰 08 [家宽级] 0.2MB/s 2984ms
-  server: quick.634570.xyz
-  port: 34567
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 07 [家宽级] 0.6MB/s 1278ms
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
   udp: true
-  type: hysteria2
-  password: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇹🇼 08 [家宽级] 0.2MB/s 2210ms
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 01 [家宽级] 57.4MB/s 3328ms
-  - 🇩🇪 02 [家宽级] 7.1MB/s 846ms
-  - 🇩🇪 03 [家宽级] 4.2MB/s 686ms
-  - 🇭🇰 04 [家宽级] 3.3MB/s 978ms
-  - 🇮🇩 05 [家宽级] 2.8MB/s 898ms
-  - 🇭🇰 06 [家宽级] 1.9MB/s 1279ms
-  - 🇰🇷 07 [家宽级] 0.3MB/s 885ms
-  - 🇭🇰 08 [家宽级] 0.2MB/s 2984ms
+  - 🇺🇸 01 [家宽级] 7.1MB/s 400ms
+  - 🇰🇷 02 [家宽级] 63.1MB/s 10717ms
+  - 🇭🇰 03 [家宽级] 7.8MB/s 1010ms
+  - 🇭🇰 04 [家宽级] 4.8MB/s 866ms
+  - 🇭🇰 05 [家宽级] 1.5MB/s 1508ms
+  - 🇭🇰 06 [家宽级] 1.4MB/s 1621ms
+  - 🇹🇼 07 [家宽级] 0.6MB/s 1278ms
+  - 🇹🇼 08 [家宽级] 0.2MB/s 2210ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 01 [家宽级] 57.4MB/s 3328ms
-  - 🇩🇪 02 [家宽级] 7.1MB/s 846ms
-  - 🇩🇪 03 [家宽级] 4.2MB/s 686ms
-  - 🇭🇰 04 [家宽级] 3.3MB/s 978ms
-  - 🇮🇩 05 [家宽级] 2.8MB/s 898ms
-  - 🇭🇰 06 [家宽级] 1.9MB/s 1279ms
-  - 🇰🇷 07 [家宽级] 0.3MB/s 885ms
-  - 🇭🇰 08 [家宽级] 0.2MB/s 2984ms
+  - 🇺🇸 01 [家宽级] 7.1MB/s 400ms
+  - 🇰🇷 02 [家宽级] 63.1MB/s 10717ms
+  - 🇭🇰 03 [家宽级] 7.8MB/s 1010ms
+  - 🇭🇰 04 [家宽级] 4.8MB/s 866ms
+  - 🇭🇰 05 [家宽级] 1.5MB/s 1508ms
+  - 🇭🇰 06 [家宽级] 1.4MB/s 1621ms
+  - 🇹🇼 07 [家宽级] 0.6MB/s 1278ms
+  - 🇹🇼 08 [家宽级] 0.2MB/s 2210ms
 rules:
 - MATCH,PROXIES
