@@ -4,23 +4,31 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 01 [家宽级] 3.6MB/s 795ms
-  server: 78a05dda-tpneo0-tzzpok-1sllg.nw4.hyhuawei.com
+- name: 🇭🇰 01 [家宽级] 4.5MB/s 842ms
+  server: ddrr2.tube-cat.com
+  port: 30492
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.hk9.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇭🇰 02 [家宽级] 4.5MB/s 1004ms
+  server: ddrr2.tube-cat.com
+  port: 31730
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.hk13.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇭🇰 03 [家宽级] 3.7MB/s 647ms
+  server: 12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  sni: 78a05dda-tpneo0-tzzpok-1sllg.nw4.hyhuawei.com
+  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
+  sni: 12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com
   skip-cert-verify: true
-- name: 🇭🇰 02 [家宽级] 1.8MB/s 784ms
-  server: e456acd5-tpneo0-tujecz-1qkeg.hk3.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
-  sni: e456acd5-tpneo0-tujecz-1qkeg.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 03 [家宽级] 0.4MB/s 1268ms
+- name: 🇭🇰 04 [家宽级] 1.6MB/s 1390ms
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -33,16 +41,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 01 [家宽级] 3.6MB/s 795ms
-  - 🇭🇰 02 [家宽级] 1.8MB/s 784ms
-  - 🇭🇰 03 [家宽级] 0.4MB/s 1268ms
+  - 🇭🇰 01 [家宽级] 4.5MB/s 842ms
+  - 🇭🇰 02 [家宽级] 4.5MB/s 1004ms
+  - 🇭🇰 03 [家宽级] 3.7MB/s 647ms
+  - 🇭🇰 04 [家宽级] 1.6MB/s 1390ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 01 [家宽级] 3.6MB/s 795ms
-  - 🇭🇰 02 [家宽级] 1.8MB/s 784ms
-  - 🇭🇰 03 [家宽级] 0.4MB/s 1268ms
+  - 🇭🇰 01 [家宽级] 4.5MB/s 842ms
+  - 🇭🇰 02 [家宽级] 4.5MB/s 1004ms
+  - 🇭🇰 03 [家宽级] 3.7MB/s 647ms
+  - 🇭🇰 04 [家宽级] 1.6MB/s 1390ms
 rules:
 - MATCH,PROXIES
