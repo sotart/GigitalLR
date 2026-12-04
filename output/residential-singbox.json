@@ -4,183 +4,65 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇺🇸 01 [家宽级] 5.4MB/s 485ms",
-      "server": "12.217.32.106",
+      "type": "hysteria2",
+      "tag": "🇭🇰 01 [家宽级] 4.6MB/s 938ms",
+      "server": "203.198.86.142",
       "server_port": 443,
-      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
+      "password": "336501b6-51d2-11ee-a993-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "server_name": "25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com",
         "insecure": false
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇭🇰 02 [家宽级] 4.5MB/s 842ms",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 30492,
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.hk9.cat.bilibili.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 03 [家宽级] 4.5MB/s 1004ms",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 31730,
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.hk13.cat.bilibili.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 04 [家宽级] 3.7MB/s 647ms",
-      "server": "12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com",
-      "server_port": 443,
-      "password": "6ddb6a68-d5f5-ca30-3943-cf0c9876d50c",
-      "tls": {
-        "enabled": true,
-        "server_name": "12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇰🇷 05 [家宽级] 3.7MB/s 1226ms",
-      "server": "ddrr1.tube-cat.com",
-      "server_port": 32896,
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.kr2.cat.bilibili.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇰🇷 06 [家宽级] 2.7MB/s 1460ms",
-      "server": "ddrr1.tube-cat.com",
-      "server_port": 24977,
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.kr2.cat.bilibili.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 07 [家宽级] 2.6MB/s 959ms",
-      "server": "sclass-00.catcat321.com",
-      "server_port": 20025,
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰 08 [家宽级] 1.6MB/s 1390ms",
-      "server": "5641sdds.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 09 [家宽级] 1.2MB/s 1141ms",
-      "server": "188.132.174.62",
-      "server_port": 42238,
-      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "tag": "🇹🇭 02 [家宽级] 0.2MB/s 2615ms",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
       "transport": {
         "type": "ws",
-        "path": "/websocket"
+        "path": "/cdnws",
+        "headers": {
+          "Host": "orc.a56.me"
+        }
       }
     },
     {
-      "type": "anytls",
-      "tag": "🇹🇼 10 [家宽级] 1.0MB/s 2236ms",
-      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "px.ads.linkedin.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 11 [家宽级] 0.9MB/s 1488ms",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇯🇵 12 [家宽级] 0.5MB/s 6407ms",
-      "server": "sclass-00.catcat321.com",
-      "server_port": 20129,
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": true
-      }
+      "type": "vmess",
+      "tag": "🇹🇼 03 [家宽级] 0.2MB/s 966ms",
+      "server": "dog-tw.kunlun01dns.com",
+      "server_port": 21034,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 01 [家宽级] 5.4MB/s 485ms",
-        "🇭🇰 02 [家宽级] 4.5MB/s 842ms",
-        "🇭🇰 03 [家宽级] 4.5MB/s 1004ms",
-        "🇭🇰 04 [家宽级] 3.7MB/s 647ms",
-        "🇰🇷 05 [家宽级] 3.7MB/s 1226ms",
-        "🇰🇷 06 [家宽级] 2.7MB/s 1460ms",
-        "🇹🇼 07 [家宽级] 2.6MB/s 959ms",
-        "🇭🇰 08 [家宽级] 1.6MB/s 1390ms",
-        "🇹🇷 09 [家宽级] 1.2MB/s 1141ms",
-        "🇹🇼 10 [家宽级] 1.0MB/s 2236ms",
-        "🇹🇼 11 [家宽级] 0.9MB/s 1488ms",
-        "🇯🇵 12 [家宽级] 0.5MB/s 6407ms"
+        "🇭🇰 01 [家宽级] 4.6MB/s 938ms",
+        "🇹🇭 02 [家宽级] 0.2MB/s 2615ms",
+        "🇹🇼 03 [家宽级] 0.2MB/s 966ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 01 [家宽级] 5.4MB/s 485ms",
-        "🇭🇰 02 [家宽级] 4.5MB/s 842ms",
-        "🇭🇰 03 [家宽级] 4.5MB/s 1004ms",
-        "🇭🇰 04 [家宽级] 3.7MB/s 647ms",
-        "🇰🇷 05 [家宽级] 3.7MB/s 1226ms",
-        "🇰🇷 06 [家宽级] 2.7MB/s 1460ms",
-        "🇹🇼 07 [家宽级] 2.6MB/s 959ms",
-        "🇭🇰 08 [家宽级] 1.6MB/s 1390ms",
-        "🇹🇷 09 [家宽级] 1.2MB/s 1141ms",
-        "🇹🇼 10 [家宽级] 1.0MB/s 2236ms",
-        "🇹🇼 11 [家宽级] 0.9MB/s 1488ms",
-        "🇯🇵 12 [家宽级] 0.5MB/s 6407ms"
+        "🇭🇰 01 [家宽级] 4.6MB/s 938ms",
+        "🇹🇭 02 [家宽级] 0.2MB/s 2615ms",
+        "🇹🇼 03 [家宽级] 0.2MB/s 966ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

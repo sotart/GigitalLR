@@ -4,55 +4,25 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 01 [家宽级] 4.5MB/s 842ms
-  server: ddrr2.tube-cat.com
-  port: 30492
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: r.hk9.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇭🇰 02 [家宽级] 4.5MB/s 1004ms
-  server: ddrr2.tube-cat.com
-  port: 31730
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: r.hk13.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇭🇰 03 [家宽级] 3.7MB/s 647ms
-  server: 12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com
+- name: 🇭🇰 01 [家宽级] 4.6MB/s 938ms
+  server: 203.198.86.142
   port: 443
   udp: true
   type: hysteria2
-  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
-  sni: 12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 04 [家宽级] 1.6MB/s 1390ms
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
+  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
+  sni: 25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 01 [家宽级] 4.5MB/s 842ms
-  - 🇭🇰 02 [家宽级] 4.5MB/s 1004ms
-  - 🇭🇰 03 [家宽级] 3.7MB/s 647ms
-  - 🇭🇰 04 [家宽级] 1.6MB/s 1390ms
+  - 🇭🇰 01 [家宽级] 4.6MB/s 938ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 01 [家宽级] 4.5MB/s 842ms
-  - 🇭🇰 02 [家宽级] 4.5MB/s 1004ms
-  - 🇭🇰 03 [家宽级] 3.7MB/s 647ms
-  - 🇭🇰 04 [家宽级] 1.6MB/s 1390ms
+  - 🇭🇰 01 [家宽级] 4.6MB/s 938ms
 rules:
 - MATCH,PROXIES
