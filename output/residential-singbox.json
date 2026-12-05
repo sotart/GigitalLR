@@ -4,27 +4,18 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 01 [家宽级] 4.6MB/s 938ms",
-      "server": "203.198.86.142",
-      "server_port": 443,
-      "password": "336501b6-51d2-11ee-a993-f23c9164ca5d",
-      "tls": {
-        "enabled": true,
-        "server_name": "25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇭 02 [家宽级] 0.2MB/s 2615ms",
-      "server": "188.114.97.1",
+      "tag": "🇩🇪 01 [家宽级] 5.2MB/s 168ms",
+      "server": "172.64.88.98",
       "server_port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
       "tls": {
         "enabled": true,
-        "server_name": "orc.a56.me",
+        "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -32,37 +23,109 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/cdnws",
+        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
         "headers": {
-          "Host": "orc.a56.me"
+          "Host": "1v5vp5jsq611a5dsm.pages.dev"
         }
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇼 03 [家宽级] 0.2MB/s 966ms",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21034,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
+      "type": "hysteria2",
+      "tag": "🇭🇰 02 [家宽级] 2.3MB/s 1044ms",
+      "server": "da2cd62d-tpneo0-tv7dx2-py5w.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "ae5338ae-9a70-58c9-3d47-7d54a5675715",
+      "tls": {
+        "enabled": true,
+        "server_name": "da2cd62d-tpneo0-tv7dx2-py5w.nw4.hyhuawei.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 03 [家宽级] 1.4MB/s 5135ms",
+      "server": "73d8287b-tpsyo0-twjnjx-1q9g2.hk3.hyhuawei.com",
+      "server_port": 443,
+      "password": "9d80dd14-ac44-11ee-a116-f23c9164ca5d",
+      "tls": {
+        "enabled": true,
+        "server_name": "73d8287b-tpsyo0-twjnjx-1q9g2.hk3.hyhuawei.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 04 [家宽级] 1.2MB/s 1588ms",
+      "server": "ibsdsf.df6h451rh.xin",
+      "server_port": 443,
+      "password": "2902c46c8493",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 05 [家宽级] 1.1MB/s 1314ms",
+      "server": "rtifgjdr.df6h451rh.xin",
+      "server_port": 443,
+      "password": "2902c46c8493",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 06 [家宽级] 0.3MB/s 2664ms",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 07 [家宽级] 0.3MB/s 1217ms",
+      "server": "5641sdds.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "images.ctfassets.net",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 01 [家宽级] 4.6MB/s 938ms",
-        "🇹🇭 02 [家宽级] 0.2MB/s 2615ms",
-        "🇹🇼 03 [家宽级] 0.2MB/s 966ms"
+        "🇩🇪 01 [家宽级] 5.2MB/s 168ms",
+        "🇭🇰 02 [家宽级] 2.3MB/s 1044ms",
+        "🇭🇰 03 [家宽级] 1.4MB/s 5135ms",
+        "🇭🇰 04 [家宽级] 1.2MB/s 1588ms",
+        "🇹🇼 05 [家宽级] 1.1MB/s 1314ms",
+        "🇹🇼 06 [家宽级] 0.3MB/s 2664ms",
+        "🇭🇰 07 [家宽级] 0.3MB/s 1217ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 01 [家宽级] 4.6MB/s 938ms",
-        "🇹🇭 02 [家宽级] 0.2MB/s 2615ms",
-        "🇹🇼 03 [家宽级] 0.2MB/s 966ms"
+        "🇩🇪 01 [家宽级] 5.2MB/s 168ms",
+        "🇭🇰 02 [家宽级] 2.3MB/s 1044ms",
+        "🇭🇰 03 [家宽级] 1.4MB/s 5135ms",
+        "🇭🇰 04 [家宽级] 1.2MB/s 1588ms",
+        "🇹🇼 05 [家宽级] 1.1MB/s 1314ms",
+        "🇹🇼 06 [家宽级] 0.3MB/s 2664ms",
+        "🇭🇰 07 [家宽级] 0.3MB/s 1217ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

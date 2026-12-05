@@ -4,52 +4,92 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 01 [家宽级] 4.6MB/s 938ms
-  server: 203.198.86.142
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  sni: 25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇹🇭 02 [家宽级] 0.2MB/s 2615ms
-  server: 188.114.97.1
+- name: 🇩🇪 01 [家宽级] 5.2MB/s 168ms
+  server: 172.64.88.98
   port: 443
   udp: true
   type: vless
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
   tls: true
-  servername: orc.a56.me
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
     headers:
-      Host: orc.a56.me
-- name: 🇹🇼 03 [家宽级] 0.2MB/s 966ms
-  server: dog-tw.kunlun01dns.com
-  port: 21034
+      Host: 1v5vp5jsq611a5dsm.pages.dev
+- name: 🇭🇰 02 [家宽级] 2.3MB/s 1044ms
+  server: da2cd62d-tpneo0-tv7dx2-py5w.nw4.hyhuawei.com
+  port: 443
   udp: true
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
+  type: hysteria2
+  password: ae5338ae-9a70-58c9-3d47-7d54a5675715
+  sni: da2cd62d-tpneo0-tv7dx2-py5w.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 03 [家宽级] 1.4MB/s 5135ms
+  server: 73d8287b-tpsyo0-twjnjx-1q9g2.hk3.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
+  sni: 73d8287b-tpsyo0-twjnjx-1q9g2.hk3.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 04 [家宽级] 1.2MB/s 1588ms
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 05 [家宽级] 1.1MB/s 1314ms
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 06 [家宽级] 0.3MB/s 2664ms
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇭🇰 07 [家宽级] 0.3MB/s 1217ms
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 01 [家宽级] 4.6MB/s 938ms
-  - 🇹🇭 02 [家宽级] 0.2MB/s 2615ms
-  - 🇹🇼 03 [家宽级] 0.2MB/s 966ms
+  - 🇩🇪 01 [家宽级] 5.2MB/s 168ms
+  - 🇭🇰 02 [家宽级] 2.3MB/s 1044ms
+  - 🇭🇰 03 [家宽级] 1.4MB/s 5135ms
+  - 🇭🇰 04 [家宽级] 1.2MB/s 1588ms
+  - 🇹🇼 05 [家宽级] 1.1MB/s 1314ms
+  - 🇹🇼 06 [家宽级] 0.3MB/s 2664ms
+  - 🇭🇰 07 [家宽级] 0.3MB/s 1217ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 01 [家宽级] 4.6MB/s 938ms
-  - 🇹🇭 02 [家宽级] 0.2MB/s 2615ms
-  - 🇹🇼 03 [家宽级] 0.2MB/s 966ms
+  - 🇩🇪 01 [家宽级] 5.2MB/s 168ms
+  - 🇭🇰 02 [家宽级] 2.3MB/s 1044ms
+  - 🇭🇰 03 [家宽级] 1.4MB/s 5135ms
+  - 🇭🇰 04 [家宽级] 1.2MB/s 1588ms
+  - 🇹🇼 05 [家宽级] 1.1MB/s 1314ms
+  - 🇹🇼 06 [家宽级] 0.3MB/s 2664ms
+  - 🇭🇰 07 [家宽级] 0.3MB/s 1217ms
 rules:
 - MATCH,PROXIES

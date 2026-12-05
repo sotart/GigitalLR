@@ -4,25 +4,35 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 0.2MB/s 966ms
-  server: dog-tw.kunlun01dns.com
-  port: 21034
+- name: 🇹🇼 01 [家宽级] 1.1MB/s 1314ms
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
   udp: true
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 02 [家宽级] 0.3MB/s 2664ms
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 0.2MB/s 966ms
+  - 🇹🇼 01 [家宽级] 1.1MB/s 1314ms
+  - 🇹🇼 02 [家宽级] 0.3MB/s 2664ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 0.2MB/s 966ms
+  - 🇹🇼 01 [家宽级] 1.1MB/s 1314ms
+  - 🇹🇼 02 [家宽级] 0.3MB/s 2664ms
 rules:
 - MATCH,PROXIES
