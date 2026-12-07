@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 2.2MB/s 1191ms
+- name: 🇹🇼 01 [家宽级] 0.7MB/s 2174ms
   server: rtifgjdr.df6h451rh.xin
   port: 443
   udp: true
@@ -12,27 +12,17 @@ proxies:
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇹🇼 02 [家宽级] 1.6MB/s 1232ms
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 2.2MB/s 1191ms
-  - 🇹🇼 02 [家宽级] 1.6MB/s 1232ms
+  - 🇹🇼 01 [家宽级] 0.7MB/s 2174ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 2.2MB/s 1191ms
-  - 🇹🇼 02 [家宽级] 1.6MB/s 1232ms
+  - 🇹🇼 01 [家宽级] 0.7MB/s 2174ms
 rules:
 - MATCH,PROXIES
