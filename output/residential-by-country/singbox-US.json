@@ -5,29 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇸 01 [家宽级] 2.3MB/s 730ms",
-      "server": "104.21.13.229",
-      "server_port": 443,
-      "uuid": "5f11c240-89df-494c-9c81-8b619023bb58",
-      "tls": {
-        "enabled": true,
-        "server_name": "789156.xyz",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "789156.xyz"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 02 [家宽级] 0.3MB/s 1086ms",
+      "tag": "🇺🇸 01 [家宽级] 0.1MB/s 1348ms",
       "server": "186.244.245.117",
       "server_port": 443,
       "uuid": "996e64f3-33f4-4cf1-8c0b-34221c2660a2",
@@ -51,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 01 [家宽级] 2.3MB/s 730ms",
-        "🇺🇸 02 [家宽级] 0.3MB/s 1086ms"
+        "🇺🇸 01 [家宽级] 0.1MB/s 1348ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 01 [家宽级] 2.3MB/s 730ms",
-        "🇺🇸 02 [家宽级] 0.3MB/s 1086ms"
+        "🇺🇸 01 [家宽级] 0.1MB/s 1348ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
