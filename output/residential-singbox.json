@@ -4,9 +4,21 @@
   },
   "outbounds": [
     {
+      "type": "trojan",
+      "tag": "🇰🇷 01 [家宽级] 5.6MB/s 1172ms",
+      "server": "ddrr2.tube-cat.com",
+      "server_port": 25476,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.KR3.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇹🇷 01 [家宽级] 4.0MB/s 1061ms",
-      "server": "188.132.174.106",
+      "tag": "🇹🇷 02 [家宽级] 2.8MB/s 879ms",
+      "server": "38.17.64.196",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -25,41 +37,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 02 [家宽级] 0.1MB/s 1348ms",
-      "server": "186.244.245.117",
-      "server_port": 443,
-      "uuid": "996e64f3-33f4-4cf1-8c0b-34221c2660a2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
-          "short_id": "c5265be9bcd5c30c"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 01 [家宽级] 4.0MB/s 1061ms",
-        "🇺🇸 02 [家宽级] 0.1MB/s 1348ms"
+        "🇰🇷 01 [家宽级] 5.6MB/s 1172ms",
+        "🇹🇷 02 [家宽级] 2.8MB/s 879ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 01 [家宽级] 4.0MB/s 1061ms",
-        "🇺🇸 02 [家宽级] 0.1MB/s 1348ms"
+        "🇰🇷 01 [家宽级] 5.6MB/s 1172ms",
+        "🇹🇷 02 [家宽级] 2.8MB/s 879ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
