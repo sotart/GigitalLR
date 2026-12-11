@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 01 [家宽级] 3.4MB/s 616ms
+- name: 🇹🇷 01 [家宽级] 2.7MB/s 1002ms
   server: 38.17.64.196
   port: 443
   udp: true
@@ -17,17 +17,26 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
+- name: 🇹🇷 02 [家宽级] 2.3MB/s 1253ms
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 01 [家宽级] 3.4MB/s 616ms
+  - 🇹🇷 01 [家宽级] 2.7MB/s 1002ms
+  - 🇹🇷 02 [家宽级] 2.3MB/s 1253ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 01 [家宽级] 3.4MB/s 616ms
+  - 🇹🇷 01 [家宽级] 2.7MB/s 1002ms
+  - 🇹🇷 02 [家宽级] 2.3MB/s 1253ms
 rules:
 - MATCH,PROXIES

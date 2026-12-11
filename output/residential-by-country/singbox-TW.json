@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇼 01 [家宽级] 3.7MB/s 689ms",
+      "tag": "🇹🇼 01 [家宽级] 2.2MB/s 903ms",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -25,32 +25,18 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 02 [家宽级] 1.7MB/s 1013ms",
-      "server": "203.74.127.194",
-      "server_port": 20005,
-      "password": "aa2a99aedbb0487a",
-      "tls": {
-        "enabled": true,
-        "server_name": "it194.pacemakere.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 01 [家宽级] 3.7MB/s 689ms",
-        "🇹🇼 02 [家宽级] 1.7MB/s 1013ms"
+        "🇹🇼 01 [家宽级] 2.2MB/s 903ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 01 [家宽级] 3.7MB/s 689ms",
-        "🇹🇼 02 [家宽级] 1.7MB/s 1013ms"
+        "🇹🇼 01 [家宽级] 2.2MB/s 903ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

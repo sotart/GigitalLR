@@ -4,20 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 3.7MB/s 689ms
-  server: 154.9.247.40
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇷 02 [家宽级] 3.4MB/s 616ms
+- name: 🇹🇷 01 [家宽级] 2.7MB/s 1002ms
   server: 38.17.64.196
   port: 443
   udp: true
@@ -30,39 +17,41 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇰🇷 03 [家宽级] 2.6MB/s 4381ms
-  server: ddrr2.tube-cat.com
-  port: 25476
+- name: 🇹🇷 02 [家宽级] 2.3MB/s 1253ms
+  server: trtn.fusetea.ir
+  port: 4050
   udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.kr3.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇹🇼 04 [家宽级] 1.7MB/s 1013ms
-  server: 203.74.127.194
-  port: 20005
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+- name: 🇹🇼 03 [家宽级] 2.2MB/s 903ms
+  server: 154.9.247.40
+  port: 443
   udp: true
-  type: trojan
-  password: aa2a99aedbb0487a
-  sni: it194.pacemakere.com
-  skip-cert-verify: false
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 3.7MB/s 689ms
-  - 🇹🇷 02 [家宽级] 3.4MB/s 616ms
-  - 🇰🇷 03 [家宽级] 2.6MB/s 4381ms
-  - 🇹🇼 04 [家宽级] 1.7MB/s 1013ms
+  - 🇹🇷 01 [家宽级] 2.7MB/s 1002ms
+  - 🇹🇷 02 [家宽级] 2.3MB/s 1253ms
+  - 🇹🇼 03 [家宽级] 2.2MB/s 903ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 3.7MB/s 689ms
-  - 🇹🇷 02 [家宽级] 3.4MB/s 616ms
-  - 🇰🇷 03 [家宽级] 2.6MB/s 4381ms
-  - 🇹🇼 04 [家宽级] 1.7MB/s 1013ms
+  - 🇹🇷 01 [家宽级] 2.7MB/s 1002ms
+  - 🇹🇷 02 [家宽级] 2.3MB/s 1253ms
+  - 🇹🇼 03 [家宽级] 2.2MB/s 903ms
 rules:
 - MATCH,PROXIES
