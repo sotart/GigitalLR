@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇷 01 [家宽级] 2.7MB/s 1002ms",
-      "server": "38.17.64.196",
+      "tag": "🇹🇷 01 [家宽级] 4.0MB/s 876ms",
+      "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -25,28 +25,18 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 02 [家宽级] 2.3MB/s 1253ms",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 01 [家宽级] 2.7MB/s 1002ms",
-        "🇹🇷 02 [家宽级] 2.3MB/s 1253ms"
+        "🇹🇷 01 [家宽级] 4.0MB/s 876ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 01 [家宽级] 2.7MB/s 1002ms",
-        "🇹🇷 02 [家宽级] 2.3MB/s 1253ms"
+        "🇹🇷 01 [家宽级] 4.0MB/s 876ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

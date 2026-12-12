@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇷 01 [家宽级] 2.7MB/s 1002ms",
-      "server": "38.17.64.196",
+      "tag": "🇹🇷 01 [家宽级] 4.0MB/s 876ms",
+      "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -25,16 +25,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 02 [家宽级] 2.3MB/s 1253ms",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇼 03 [家宽级] 2.2MB/s 903ms",
+      "tag": "🇹🇼 02 [家宽级] 3.1MB/s 1000ms",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -54,22 +46,76 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇭🇰 03 [家宽级] 2.3MB/s 1343ms",
+      "server": "f01.fzvip1.com",
+      "server_port": 27100,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇰🇷 04 [家宽级] 2.3MB/s 1632ms",
+      "server": "f01.fzvip1.com",
+      "server_port": 27190,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇦 05 [家宽级] 2.3MB/s 2324ms",
+      "server": "f01.fzvip1.com",
+      "server_port": 27300,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇵🇭 06 [家宽级] 0.2MB/s 1719ms",
+      "server": "f01.fzvip1.com",
+      "server_port": 27305,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 01 [家宽级] 2.7MB/s 1002ms",
-        "🇹🇷 02 [家宽级] 2.3MB/s 1253ms",
-        "🇹🇼 03 [家宽级] 2.2MB/s 903ms"
+        "🇹🇷 01 [家宽级] 4.0MB/s 876ms",
+        "🇹🇼 02 [家宽级] 3.1MB/s 1000ms",
+        "🇭🇰 03 [家宽级] 2.3MB/s 1343ms",
+        "🇰🇷 04 [家宽级] 2.3MB/s 1632ms",
+        "🇨🇦 05 [家宽级] 2.3MB/s 2324ms",
+        "🇵🇭 06 [家宽级] 0.2MB/s 1719ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 01 [家宽级] 2.7MB/s 1002ms",
-        "🇹🇷 02 [家宽级] 2.3MB/s 1253ms",
-        "🇹🇼 03 [家宽级] 2.2MB/s 903ms"
+        "🇹🇷 01 [家宽级] 4.0MB/s 876ms",
+        "🇹🇼 02 [家宽级] 3.1MB/s 1000ms",
+        "🇭🇰 03 [家宽级] 2.3MB/s 1343ms",
+        "🇰🇷 04 [家宽级] 2.3MB/s 1632ms",
+        "🇨🇦 05 [家宽级] 2.3MB/s 2324ms",
+        "🇵🇭 06 [家宽级] 0.2MB/s 1719ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
