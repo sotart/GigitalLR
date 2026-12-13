@@ -4,14 +4,14 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 01 [S级] 14.1MB/s 256ms
-  server: 200.102.179.179
-  port: 8388
+- name: 🇺🇸 01 [S级] 35.1MB/s 74ms
+  server: 193.151.160.18
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇺🇸 02 [S级] 26.8MB/s 282ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 02 [S级] 22.1MB/s 162ms
   server: 38.125.120.177
   port: 443
   udp: true
@@ -23,8 +23,50 @@ proxies:
     public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
     short-id: 472c65f5eb2cec18
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇮🇱 03 [S级] 27.3MB/s 366ms
+  client-fingerprint: safari
+- name: 🇺🇸 03 [S级] 14.6MB/s 188ms
+  server: 200.102.179.179
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇺🇸 04 [S级] 8.9MB/s 192ms
+  server: 129.146.138.113
+  port: 58
+  udp: true
+  type: vless
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+- name: 🇺🇸 05 [S级] 11.4MB/s 211ms
+  server: 79.110.54.250
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 06 [S级] 6.8MB/s 224ms
+  server: 38.84.201.53
+  port: 32080
+  udp: true
+  type: vmess
+  uuid: 2d8f4b86-93e5-449d-834e-fd026ad38579
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /QQqun-737805443
+- name: 🇺🇸 07 [S级] 10.7MB/s 214ms
+  server: 129.146.77.248
+  port: 39495
+  udp: true
+  type: vmess
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+- name: 🇮🇱 08 [S级] 21.7MB/s 173ms
   server: 185.95.231.156
   port: 443
   udp: true
@@ -37,39 +79,311 @@ proxies:
     short-id: a3a578ab
   servername: www.apple.com
   client-fingerprint: random
-- name: 🇺🇸 04 [S级] 5.8MB/s 378ms
-  server: 173.244.56.9
+- name: 🇺🇸 09 [S级] 9.3MB/s 238ms
+  server: 38.76.150.108
+  port: 36712
+  udp: true
+  type: hysteria2
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  sni: 38.76.150.108
+  skip-cert-verify: true
+- name: 🇺🇸 10 [S级] 8.2MB/s 284ms
+  server: 16.216.65.71
+  port: 2096
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
+- name: 🇺🇸 11 [S级] 7.8MB/s 271ms
+  server: 3.16.50.88
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 3.16.50.88
+  skip-cert-verify: true
+- name: 🇬🇧 12 [S级] 5.4MB/s 295ms
+  server: 57.129.131.200
+  port: 4443
+  udp: true
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇺🇸 13 [S级] 10.0MB/s 256ms
+  server: 18.144.176.31
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  servername: www.amd.com
+  client-fingerprint: firefox
+- name: 🇺🇸 14 [S级] 24.8MB/s 318ms
+  server: leviko-us9606.shopingggg.ir
+  port: 443
+  udp: true
+  type: vless
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  servername: yahoo.com
+  client-fingerprint: chrome
+- name: 🇺🇸 15 [S级] 8.0MB/s 242ms
+  server: 47.89.232.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  sni: 47.89.232.46
+  skip-cert-verify: true
+- name: 🇩🇪 16 [S级] 5.5MB/s 330ms
+  server: 35.177.221.187
   port: 443
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧 05 [S级] 3.1MB/s 391ms
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇦🇪 17 [S级] 5.0MB/s 351ms
+  server: 151.241.19.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 18 [S级] 5.2MB/s 363ms
+  server: 54.194.198.81
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 19 [S级] 5.2MB/s 378ms
+  server: 13.38.75.169
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 20 [S级] 4.9MB/s 342ms
+  server: 35.180.44.17
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇦🇪 21 [S级] 4.8MB/s 391ms
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 22 [S级] 5.0MB/s 320ms
+  server: 64.188.98.2
+  port: 8444
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
+- name: 🇳🇱 23 [S级] 4.5MB/s 344ms
+  server: 193.29.139.235
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇪🇸 24 [S级] 5.7MB/s 311ms
+  server: 5.188.181.201
+  port: 9027
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+- name: 🇩🇪 25 [S级] 4.9MB/s 396ms
+  server: 94.130.148.115
+  port: 1202
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
+- name: 🇬🇧 26 [S级] 5.1MB/s 341ms
   server: 67.159.56.5
   port: 8388
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ~4HT,}bC@heiRai
+- name: 🇺🇸 27 [S级] 11.0MB/s 278ms
+  server: 172.235.50.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  tls: true
+  reality-opts:
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇳🇱 28 [S级] 4.5MB/s 372ms
+  server: 82.38.31.61
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇺🇸 29 [S级] 11.1MB/s 278ms
+  server: 79.110.53.169
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 30 [S级] 11.1MB/s 286ms
+  server: 172.235.32.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇳🇱 31 [S级] 4.3MB/s 357ms
+  server: 82.38.31.186
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸 32 [S级] 4.8MB/s 301ms
+  server: 172.233.129.172
+  port: 443
+  udp: true
+  type: vless
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  tls: true
+  reality-opts:
+    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
+    short-id: 5818adc3
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇩🇪 33 [S级] 4.7MB/s 350ms
+  server: 159.195.207.238
+  port: 49313
+  udp: true
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇺🇸 34 [S级] 3.5MB/s 212ms
+  server: 173.244.56.9
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇫🇷 35 [S级] 3.6MB/s 371ms
+  server: 23.162.152.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 01 [S级] 14.1MB/s 256ms
-  - 🇺🇸 02 [S级] 26.8MB/s 282ms
-  - 🇮🇱 03 [S级] 27.3MB/s 366ms
-  - 🇺🇸 04 [S级] 5.8MB/s 378ms
-  - 🇬🇧 05 [S级] 3.1MB/s 391ms
+  - 🇺🇸 01 [S级] 35.1MB/s 74ms
+  - 🇺🇸 02 [S级] 22.1MB/s 162ms
+  - 🇺🇸 03 [S级] 14.6MB/s 188ms
+  - 🇺🇸 04 [S级] 8.9MB/s 192ms
+  - 🇺🇸 05 [S级] 11.4MB/s 211ms
+  - 🇺🇸 06 [S级] 6.8MB/s 224ms
+  - 🇺🇸 07 [S级] 10.7MB/s 214ms
+  - 🇮🇱 08 [S级] 21.7MB/s 173ms
+  - 🇺🇸 09 [S级] 9.3MB/s 238ms
+  - 🇺🇸 10 [S级] 8.2MB/s 284ms
+  - 🇺🇸 11 [S级] 7.8MB/s 271ms
+  - 🇬🇧 12 [S级] 5.4MB/s 295ms
+  - 🇺🇸 13 [S级] 10.0MB/s 256ms
+  - 🇺🇸 14 [S级] 24.8MB/s 318ms
+  - 🇺🇸 15 [S级] 8.0MB/s 242ms
+  - 🇩🇪 16 [S级] 5.5MB/s 330ms
+  - 🇦🇪 17 [S级] 5.0MB/s 351ms
+  - 🇩🇪 18 [S级] 5.2MB/s 363ms
+  - 🇩🇪 19 [S级] 5.2MB/s 378ms
+  - 🇩🇪 20 [S级] 4.9MB/s 342ms
+  - 🇦🇪 21 [S级] 4.8MB/s 391ms
+  - 🇺🇸 22 [S级] 5.0MB/s 320ms
+  - 🇳🇱 23 [S级] 4.5MB/s 344ms
+  - 🇪🇸 24 [S级] 5.7MB/s 311ms
+  - 🇩🇪 25 [S级] 4.9MB/s 396ms
+  - 🇬🇧 26 [S级] 5.1MB/s 341ms
+  - 🇺🇸 27 [S级] 11.0MB/s 278ms
+  - 🇳🇱 28 [S级] 4.5MB/s 372ms
+  - 🇺🇸 29 [S级] 11.1MB/s 278ms
+  - 🇺🇸 30 [S级] 11.1MB/s 286ms
+  - 🇳🇱 31 [S级] 4.3MB/s 357ms
+  - 🇺🇸 32 [S级] 4.8MB/s 301ms
+  - 🇩🇪 33 [S级] 4.7MB/s 350ms
+  - 🇺🇸 34 [S级] 3.5MB/s 212ms
+  - 🇫🇷 35 [S级] 3.6MB/s 371ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 01 [S级] 14.1MB/s 256ms
-  - 🇺🇸 02 [S级] 26.8MB/s 282ms
-  - 🇮🇱 03 [S级] 27.3MB/s 366ms
-  - 🇺🇸 04 [S级] 5.8MB/s 378ms
-  - 🇬🇧 05 [S级] 3.1MB/s 391ms
+  - 🇺🇸 01 [S级] 35.1MB/s 74ms
+  - 🇺🇸 02 [S级] 22.1MB/s 162ms
+  - 🇺🇸 03 [S级] 14.6MB/s 188ms
+  - 🇺🇸 04 [S级] 8.9MB/s 192ms
+  - 🇺🇸 05 [S级] 11.4MB/s 211ms
+  - 🇺🇸 06 [S级] 6.8MB/s 224ms
+  - 🇺🇸 07 [S级] 10.7MB/s 214ms
+  - 🇮🇱 08 [S级] 21.7MB/s 173ms
+  - 🇺🇸 09 [S级] 9.3MB/s 238ms
+  - 🇺🇸 10 [S级] 8.2MB/s 284ms
+  - 🇺🇸 11 [S级] 7.8MB/s 271ms
+  - 🇬🇧 12 [S级] 5.4MB/s 295ms
+  - 🇺🇸 13 [S级] 10.0MB/s 256ms
+  - 🇺🇸 14 [S级] 24.8MB/s 318ms
+  - 🇺🇸 15 [S级] 8.0MB/s 242ms
+  - 🇩🇪 16 [S级] 5.5MB/s 330ms
+  - 🇦🇪 17 [S级] 5.0MB/s 351ms
+  - 🇩🇪 18 [S级] 5.2MB/s 363ms
+  - 🇩🇪 19 [S级] 5.2MB/s 378ms
+  - 🇩🇪 20 [S级] 4.9MB/s 342ms
+  - 🇦🇪 21 [S级] 4.8MB/s 391ms
+  - 🇺🇸 22 [S级] 5.0MB/s 320ms
+  - 🇳🇱 23 [S级] 4.5MB/s 344ms
+  - 🇪🇸 24 [S级] 5.7MB/s 311ms
+  - 🇩🇪 25 [S级] 4.9MB/s 396ms
+  - 🇬🇧 26 [S级] 5.1MB/s 341ms
+  - 🇺🇸 27 [S级] 11.0MB/s 278ms
+  - 🇳🇱 28 [S级] 4.5MB/s 372ms
+  - 🇺🇸 29 [S级] 11.1MB/s 278ms
+  - 🇺🇸 30 [S级] 11.1MB/s 286ms
+  - 🇳🇱 31 [S级] 4.3MB/s 357ms
+  - 🇺🇸 32 [S级] 4.8MB/s 301ms
+  - 🇩🇪 33 [S级] 4.7MB/s 350ms
+  - 🇺🇸 34 [S级] 3.5MB/s 212ms
+  - 🇫🇷 35 [S级] 3.6MB/s 371ms
 rules:
 - MATCH,PROXIES

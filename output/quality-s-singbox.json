@@ -5,15 +5,15 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇺🇸 01 [S级] 14.1MB/s 256ms",
-      "server": "200.102.179.179",
-      "server_port": 8388,
+      "tag": "🇺🇸 01 [S级] 35.1MB/s 74ms",
+      "server": "193.151.160.18",
+      "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 02 [S级] 26.8MB/s 282ms",
+      "tag": "🇺🇸 02 [S级] 22.1MB/s 162ms",
       "server": "38.125.120.177",
       "server_port": 443,
       "uuid": "58c71bfc-ec29-4b4a-b255-b32d9bc4b125",
@@ -23,7 +23,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -33,8 +33,55 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 03 [S级] 14.6MB/s 188ms",
+      "server": "200.102.179.179",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
       "type": "vless",
-      "tag": "🇮🇱 03 [S级] 27.3MB/s 366ms",
+      "tag": "🇺🇸 04 [S级] 8.9MB/s 192ms",
+      "server": "129.146.138.113",
+      "server_port": 58,
+      "uuid": "9045d71f-4157-4cbd-a129-f7992926f4b6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 05 [S级] 11.4MB/s 211ms",
+      "server": "79.110.54.250",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 06 [S级] 6.8MB/s 224ms",
+      "server": "38.84.201.53",
+      "server_port": 32080,
+      "uuid": "2d8f4b86-93e5-449d-834e-fd026ad38579",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/QQqun-737805443"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 07 [S级] 10.7MB/s 214ms",
+      "server": "129.146.77.248",
+      "server_port": 39495,
+      "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/cctv13.m3u8"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇱 08 [S级] 21.7MB/s 173ms",
       "server": "185.95.231.156",
       "server_port": 443,
       "uuid": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
@@ -54,8 +101,292 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇺🇸 09 [S级] 9.3MB/s 238ms",
+      "server": "38.76.150.108",
+      "server_port": 36712,
+      "password": "AIcYjw5Oc9Rrrr9SGDUBbBIC",
+      "tls": {
+        "enabled": true,
+        "server_name": "38.76.150.108",
+        "insecure": true
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇺🇸 04 [S级] 5.8MB/s 378ms",
+      "tag": "🇺🇸 10 [S级] 8.2MB/s 284ms",
+      "server": "16.216.65.71",
+      "server_port": 2096,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0="
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇺🇸 11 [S级] 7.8MB/s 271ms",
+      "server": "3.16.50.88",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "3.16.50.88",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 12 [S级] 5.4MB/s 295ms",
+      "server": "57.129.131.200",
+      "server_port": 4443,
+      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 13 [S级] 10.0MB/s 256ms",
+      "server": "18.144.176.31",
+      "server_port": 443,
+      "uuid": "8251213a-d8d8-4386-990e-eb278943292d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amd.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o",
+          "short_id": "99d2b87fbd"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 14 [S级] 24.8MB/s 318ms",
+      "server": "leviko-us9606.shopingggg.ir",
+      "server_port": 443,
+      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "yahoo.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+          "short_id": "c39cc7310a"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇺🇸 15 [S级] 8.0MB/s 242ms",
+      "server": "47.89.232.46",
+      "server_port": 8443,
+      "password": "4afd4e1b1b0edd429b10d800a1cf64a7",
+      "tls": {
+        "enabled": true,
+        "server_name": "47.89.232.46",
+        "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 16 [S级] 5.5MB/s 330ms",
+      "server": "35.177.221.187",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇪 17 [S级] 5.0MB/s 351ms",
+      "server": "151.241.19.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 18 [S级] 5.2MB/s 363ms",
+      "server": "54.194.198.81",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 19 [S级] 5.2MB/s 378ms",
+      "server": "13.38.75.169",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 20 [S级] 4.9MB/s 342ms",
+      "server": "35.180.44.17",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇪 21 [S级] 4.8MB/s 391ms",
+      "server": "151.241.19.29",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 22 [S级] 5.0MB/s 320ms",
+      "server": "64.188.98.2",
+      "server_port": 8444,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 23 [S级] 4.5MB/s 344ms",
+      "server": "193.29.139.235",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 24 [S级] 5.7MB/s 311ms",
+      "server": "5.188.181.201",
+      "server_port": 9027,
+      "method": "aes-256-cfb",
+      "password": "EXN3S3eQpjE7EJu8"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 25 [S级] 4.9MB/s 396ms",
+      "server": "94.130.148.115",
+      "server_port": 1202,
+      "method": "chacha20-ietf-poly1305",
+      "password": "xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 26 [S级] 5.1MB/s 341ms",
+      "server": "67.159.56.5",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "~4HT,}bC@heiRai"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 27 [S级] 11.0MB/s 278ms",
+      "server": "172.235.50.209",
+      "server_port": 443,
+      "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU",
+          "short_id": "0c2ca327"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 28 [S级] 4.5MB/s 372ms",
+      "server": "82.38.31.61",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 29 [S级] 11.1MB/s 278ms",
+      "server": "79.110.53.169",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 30 [S级] 11.1MB/s 286ms",
+      "server": "172.235.32.253",
+      "server_port": 443,
+      "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA",
+          "short_id": "ac184496"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 31 [S级] 4.3MB/s 357ms",
+      "server": "82.38.31.186",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 32 [S级] 4.8MB/s 301ms",
+      "server": "172.233.129.172",
+      "server_port": 443,
+      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4",
+          "short_id": "5818adc3"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 33 [S级] 4.7MB/s 350ms",
+      "server": "159.195.207.238",
+      "server_port": 49313,
+      "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 34 [S级] 3.5MB/s 212ms",
       "server": "173.244.56.9",
       "server_port": 443,
       "method": "aes-128-gcm",
@@ -63,33 +394,93 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 05 [S级] 3.1MB/s 391ms",
-      "server": "67.159.56.5",
-      "server_port": 8388,
+      "tag": "🇫🇷 35 [S级] 3.6MB/s 371ms",
+      "server": "23.162.152.245",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "~4HT,}bC@heiRai"
+      "password": "ySGkGhr2sKHV"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 01 [S级] 14.1MB/s 256ms",
-        "🇺🇸 02 [S级] 26.8MB/s 282ms",
-        "🇮🇱 03 [S级] 27.3MB/s 366ms",
-        "🇺🇸 04 [S级] 5.8MB/s 378ms",
-        "🇬🇧 05 [S级] 3.1MB/s 391ms"
+        "🇺🇸 01 [S级] 35.1MB/s 74ms",
+        "🇺🇸 02 [S级] 22.1MB/s 162ms",
+        "🇺🇸 03 [S级] 14.6MB/s 188ms",
+        "🇺🇸 04 [S级] 8.9MB/s 192ms",
+        "🇺🇸 05 [S级] 11.4MB/s 211ms",
+        "🇺🇸 06 [S级] 6.8MB/s 224ms",
+        "🇺🇸 07 [S级] 10.7MB/s 214ms",
+        "🇮🇱 08 [S级] 21.7MB/s 173ms",
+        "🇺🇸 09 [S级] 9.3MB/s 238ms",
+        "🇺🇸 10 [S级] 8.2MB/s 284ms",
+        "🇺🇸 11 [S级] 7.8MB/s 271ms",
+        "🇬🇧 12 [S级] 5.4MB/s 295ms",
+        "🇺🇸 13 [S级] 10.0MB/s 256ms",
+        "🇺🇸 14 [S级] 24.8MB/s 318ms",
+        "🇺🇸 15 [S级] 8.0MB/s 242ms",
+        "🇩🇪 16 [S级] 5.5MB/s 330ms",
+        "🇦🇪 17 [S级] 5.0MB/s 351ms",
+        "🇩🇪 18 [S级] 5.2MB/s 363ms",
+        "🇩🇪 19 [S级] 5.2MB/s 378ms",
+        "🇩🇪 20 [S级] 4.9MB/s 342ms",
+        "🇦🇪 21 [S级] 4.8MB/s 391ms",
+        "🇺🇸 22 [S级] 5.0MB/s 320ms",
+        "🇳🇱 23 [S级] 4.5MB/s 344ms",
+        "🇪🇸 24 [S级] 5.7MB/s 311ms",
+        "🇩🇪 25 [S级] 4.9MB/s 396ms",
+        "🇬🇧 26 [S级] 5.1MB/s 341ms",
+        "🇺🇸 27 [S级] 11.0MB/s 278ms",
+        "🇳🇱 28 [S级] 4.5MB/s 372ms",
+        "🇺🇸 29 [S级] 11.1MB/s 278ms",
+        "🇺🇸 30 [S级] 11.1MB/s 286ms",
+        "🇳🇱 31 [S级] 4.3MB/s 357ms",
+        "🇺🇸 32 [S级] 4.8MB/s 301ms",
+        "🇩🇪 33 [S级] 4.7MB/s 350ms",
+        "🇺🇸 34 [S级] 3.5MB/s 212ms",
+        "🇫🇷 35 [S级] 3.6MB/s 371ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 01 [S级] 14.1MB/s 256ms",
-        "🇺🇸 02 [S级] 26.8MB/s 282ms",
-        "🇮🇱 03 [S级] 27.3MB/s 366ms",
-        "🇺🇸 04 [S级] 5.8MB/s 378ms",
-        "🇬🇧 05 [S级] 3.1MB/s 391ms"
+        "🇺🇸 01 [S级] 35.1MB/s 74ms",
+        "🇺🇸 02 [S级] 22.1MB/s 162ms",
+        "🇺🇸 03 [S级] 14.6MB/s 188ms",
+        "🇺🇸 04 [S级] 8.9MB/s 192ms",
+        "🇺🇸 05 [S级] 11.4MB/s 211ms",
+        "🇺🇸 06 [S级] 6.8MB/s 224ms",
+        "🇺🇸 07 [S级] 10.7MB/s 214ms",
+        "🇮🇱 08 [S级] 21.7MB/s 173ms",
+        "🇺🇸 09 [S级] 9.3MB/s 238ms",
+        "🇺🇸 10 [S级] 8.2MB/s 284ms",
+        "🇺🇸 11 [S级] 7.8MB/s 271ms",
+        "🇬🇧 12 [S级] 5.4MB/s 295ms",
+        "🇺🇸 13 [S级] 10.0MB/s 256ms",
+        "🇺🇸 14 [S级] 24.8MB/s 318ms",
+        "🇺🇸 15 [S级] 8.0MB/s 242ms",
+        "🇩🇪 16 [S级] 5.5MB/s 330ms",
+        "🇦🇪 17 [S级] 5.0MB/s 351ms",
+        "🇩🇪 18 [S级] 5.2MB/s 363ms",
+        "🇩🇪 19 [S级] 5.2MB/s 378ms",
+        "🇩🇪 20 [S级] 4.9MB/s 342ms",
+        "🇦🇪 21 [S级] 4.8MB/s 391ms",
+        "🇺🇸 22 [S级] 5.0MB/s 320ms",
+        "🇳🇱 23 [S级] 4.5MB/s 344ms",
+        "🇪🇸 24 [S级] 5.7MB/s 311ms",
+        "🇩🇪 25 [S级] 4.9MB/s 396ms",
+        "🇬🇧 26 [S级] 5.1MB/s 341ms",
+        "🇺🇸 27 [S级] 11.0MB/s 278ms",
+        "🇳🇱 28 [S级] 4.5MB/s 372ms",
+        "🇺🇸 29 [S级] 11.1MB/s 278ms",
+        "🇺🇸 30 [S级] 11.1MB/s 286ms",
+        "🇳🇱 31 [S级] 4.3MB/s 357ms",
+        "🇺🇸 32 [S级] 4.8MB/s 301ms",
+        "🇩🇪 33 [S级] 4.7MB/s 350ms",
+        "🇺🇸 34 [S级] 3.5MB/s 212ms",
+        "🇫🇷 35 [S级] 3.6MB/s 371ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
