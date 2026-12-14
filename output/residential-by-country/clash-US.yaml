@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸 01 [家宽级] 7.8MB/s 454ms
+  server: 204.138.145.163
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
+    short-id: 296654cee8d6832e
+  servername: www.microsoft.com
+  client-fingerprint: random
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇺🇸 01 [家宽级] 7.8MB/s 454ms
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 01 [家宽级] 7.8MB/s 454ms
+rules:
+- MATCH,PROXIES

@@ -4,7 +4,20 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 65.5MB/s 15542ms
+- name: 🇺🇸 01 [家宽级] 7.8MB/s 454ms
+  server: 204.138.145.163
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
+    short-id: 296654cee8d6832e
+  servername: www.microsoft.com
+  client-fingerprint: random
+- name: 🇹🇼 02 [家宽级] 65.5MB/s 11539ms
   server: 154.9.247.40
   port: 443
   udp: true
@@ -16,8 +29,16 @@ proxies:
     public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇷 02 [家宽级] 3.5MB/s 3246ms
+  client-fingerprint: chrome
+- name: 🇰🇷 03 [家宽级] 3.8MB/s 2186ms
+  server: ddrr2.tube-cat.com
+  port: 25476
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: r.kr3.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇹🇷 04 [家宽级] 2.7MB/s 843ms
   server: 188.132.174.106
   port: 443
   udp: true
@@ -30,29 +51,32 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇰🇷 03 [家宽级] 3.4MB/s 1487ms
-  server: ddrr2.tube-cat.com
-  port: 25476
+- name: 🇹🇷 05 [家宽级] 2.2MB/s 1580ms
+  server: trtn.fusetea.ir
+  port: 4050
   udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.kr3.cat.bilibili.com
-  skip-cert-verify: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 65.5MB/s 15542ms
-  - 🇹🇷 02 [家宽级] 3.5MB/s 3246ms
-  - 🇰🇷 03 [家宽级] 3.4MB/s 1487ms
+  - 🇺🇸 01 [家宽级] 7.8MB/s 454ms
+  - 🇹🇼 02 [家宽级] 65.5MB/s 11539ms
+  - 🇰🇷 03 [家宽级] 3.8MB/s 2186ms
+  - 🇹🇷 04 [家宽级] 2.7MB/s 843ms
+  - 🇹🇷 05 [家宽级] 2.2MB/s 1580ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 65.5MB/s 15542ms
-  - 🇹🇷 02 [家宽级] 3.5MB/s 3246ms
-  - 🇰🇷 03 [家宽级] 3.4MB/s 1487ms
+  - 🇺🇸 01 [家宽级] 7.8MB/s 454ms
+  - 🇹🇼 02 [家宽级] 65.5MB/s 11539ms
+  - 🇰🇷 03 [家宽级] 3.8MB/s 2186ms
+  - 🇹🇷 04 [家宽级] 2.7MB/s 843ms
+  - 🇹🇷 05 [家宽级] 2.2MB/s 1580ms
 rules:
 - MATCH,PROXIES
