@@ -4,40 +4,29 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇰🇷 01 [家宽级] 2.2MB/s 1387ms",
-      "server": "f01.fzvip1.com",
-      "server_port": 27190,
-      "password": "90872b72-de10-4bd8-8a24-d7e69ed4c073",
+      "type": "vless",
+      "tag": "🇹🇼 01 [家宽级] 65.5MB/s 3603ms",
+      "server": "154.9.247.40",
+      "server_port": 443,
+      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 02 [家宽级] 1.9MB/s 921ms",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 03 [家宽级] 1.9MB/s 2547ms",
-      "server": "f01.fzvip1.com",
-      "server_port": 27120,
-      "password": "90872b72-de10-4bd8-8a24-d7e69ed4c073",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+          "short_id": "67e88077ab331caa"
+        }
       }
     },
     {
       "type": "trojan",
-      "tag": "🇰🇷 04 [家宽级] 1.4MB/s 1750ms",
+      "tag": "🇰🇷 02 [家宽级] 2.8MB/s 11430ms",
       "server": "ddrr2.tube-cat.com",
       "server_port": 25476,
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
@@ -48,47 +37,30 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 05 [家宽级] 0.1MB/s 1784ms",
-      "server": "188.132.174.106",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇻🇳 03 [家宽级] 2.0MB/s 809ms",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 01 [家宽级] 2.2MB/s 1387ms",
-        "🇻🇳 02 [家宽级] 1.9MB/s 921ms",
-        "🇭🇰 03 [家宽级] 1.9MB/s 2547ms",
-        "🇰🇷 04 [家宽级] 1.4MB/s 1750ms",
-        "🇹🇷 05 [家宽级] 0.1MB/s 1784ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 3603ms",
+        "🇰🇷 02 [家宽级] 2.8MB/s 11430ms",
+        "🇻🇳 03 [家宽级] 2.0MB/s 809ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 01 [家宽级] 2.2MB/s 1387ms",
-        "🇻🇳 02 [家宽级] 1.9MB/s 921ms",
-        "🇭🇰 03 [家宽级] 1.9MB/s 2547ms",
-        "🇰🇷 04 [家宽级] 1.4MB/s 1750ms",
-        "🇹🇷 05 [家宽级] 0.1MB/s 1784ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 3603ms",
+        "🇰🇷 02 [家宽级] 2.8MB/s 11430ms",
+        "🇻🇳 03 [家宽级] 2.0MB/s 809ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

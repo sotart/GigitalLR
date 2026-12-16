@@ -4,15 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 01 [家宽级] 2.2MB/s 1387ms
-  server: f01.fzvip1.com
-  port: 27190
-  udp: true
-  type: trojan
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇰🇷 02 [家宽级] 1.4MB/s 1750ms
+- name: 🇰🇷 01 [家宽级] 2.8MB/s 11430ms
   server: ddrr2.tube-cat.com
   port: 25476
   udp: true
@@ -25,14 +17,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 01 [家宽级] 2.2MB/s 1387ms
-  - 🇰🇷 02 [家宽级] 1.4MB/s 1750ms
+  - 🇰🇷 01 [家宽级] 2.8MB/s 11430ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 01 [家宽级] 2.2MB/s 1387ms
-  - 🇰🇷 02 [家宽级] 1.4MB/s 1750ms
+  - 🇰🇷 01 [家宽级] 2.8MB/s 11430ms
 rules:
 - MATCH,PROXIES
