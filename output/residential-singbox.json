@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇼 01 [家宽级] 65.5MB/s 3603ms",
+      "tag": "🇹🇼 01 [家宽级] 65.5MB/s 4892ms",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -15,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -25,20 +25,8 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇰🇷 02 [家宽级] 2.8MB/s 11430ms",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 25476,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.kr3.cat.bilibili.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 03 [家宽级] 2.0MB/s 809ms",
+      "tag": "🇻🇳 02 [家宽级] 2.0MB/s 756ms",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -49,18 +37,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 01 [家宽级] 65.5MB/s 3603ms",
-        "🇰🇷 02 [家宽级] 2.8MB/s 11430ms",
-        "🇻🇳 03 [家宽级] 2.0MB/s 809ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 4892ms",
+        "🇻🇳 02 [家宽级] 2.0MB/s 756ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 01 [家宽级] 65.5MB/s 3603ms",
-        "🇰🇷 02 [家宽级] 2.8MB/s 11430ms",
-        "🇻🇳 03 [家宽级] 2.0MB/s 809ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 4892ms",
+        "🇻🇳 02 [家宽级] 2.0MB/s 756ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
