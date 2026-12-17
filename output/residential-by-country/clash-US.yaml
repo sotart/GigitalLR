@@ -4,28 +4,30 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 01 [家宽级] 8.7MB/s 660ms
-  server: 104.21.70.21
-  port: 8080
+- name: 🇺🇸 01 [家宽级] 3.1MB/s 531ms
+  server: 66.132.239.9
+  port: 1443
   udp: true
   type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
+    short-id: c0056ef5
+  servername: v1-dy.ixigua.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 01 [家宽级] 8.7MB/s 660ms
+  - 🇺🇸 01 [家宽级] 3.1MB/s 531ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 01 [家宽级] 8.7MB/s 660ms
+  - 🇺🇸 01 [家宽级] 3.1MB/s 531ms
 rules:
 - MATCH,PROXIES

@@ -5,37 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇸 01 [家宽级] 8.7MB/s 660ms",
-      "server": "104.21.70.21",
-      "server_port": 8080,
-      "uuid": "a8b1d666-d3ba-4b17-90c4-ba7514c74f78",
-      "transport": {
-        "type": "ws",
-        "path": "/xiron",
-        "headers": {
-          "Host": "xstack.mahanfixe.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 02 [家宽级] 1.9MB/s 850ms",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇳 03 [家宽级] 1.9MB/s 2036ms",
-      "server": "guangzhou.ednovas.life",
-      "server_port": 22222,
-      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
-      "security": "auto"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 04 [家宽级] 0.1MB/s 834ms",
+      "tag": "🇹🇼 01 [家宽级] 65.5MB/s 3258ms",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -55,24 +25,74 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇧 02 [家宽级] 4.8MB/s 1511ms",
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 03 [家宽级] 3.1MB/s 531ms",
+      "server": "66.132.239.9",
+      "server_port": 1443,
+      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "v1-dy.ixigua.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "short_id": "c0056ef5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 04 [家宽级] 1.8MB/s 817ms",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 01 [家宽级] 8.7MB/s 660ms",
-        "🇻🇳 02 [家宽级] 1.9MB/s 850ms",
-        "🇨🇳 03 [家宽级] 1.9MB/s 2036ms",
-        "🇹🇼 04 [家宽级] 0.1MB/s 834ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 3258ms",
+        "🇬🇧 02 [家宽级] 4.8MB/s 1511ms",
+        "🇺🇸 03 [家宽级] 3.1MB/s 531ms",
+        "🇻🇳 04 [家宽级] 1.8MB/s 817ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 01 [家宽级] 8.7MB/s 660ms",
-        "🇻🇳 02 [家宽级] 1.9MB/s 850ms",
-        "🇨🇳 03 [家宽级] 1.9MB/s 2036ms",
-        "🇹🇼 04 [家宽级] 0.1MB/s 834ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 3258ms",
+        "🇬🇧 02 [家宽级] 4.8MB/s 1511ms",
+        "🇺🇸 03 [家宽级] 3.1MB/s 531ms",
+        "🇻🇳 04 [家宽级] 1.8MB/s 817ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
