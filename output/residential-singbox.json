@@ -5,7 +5,37 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇼 01 [家宽级] 65.5MB/s 4892ms",
+      "tag": "🇺🇸 01 [家宽级] 8.7MB/s 660ms",
+      "server": "104.21.70.21",
+      "server_port": 8080,
+      "uuid": "a8b1d666-d3ba-4b17-90c4-ba7514c74f78",
+      "transport": {
+        "type": "ws",
+        "path": "/xiron",
+        "headers": {
+          "Host": "xstack.mahanfixe.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 02 [家宽级] 1.9MB/s 850ms",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇳 03 [家宽级] 1.9MB/s 2036ms",
+      "server": "guangzhou.ednovas.life",
+      "server_port": 22222,
+      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
+      "security": "auto"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 04 [家宽级] 0.1MB/s 834ms",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -15,7 +45,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,28 +55,24 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 02 [家宽级] 2.0MB/s 756ms",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 01 [家宽级] 65.5MB/s 4892ms",
-        "🇻🇳 02 [家宽级] 2.0MB/s 756ms"
+        "🇺🇸 01 [家宽级] 8.7MB/s 660ms",
+        "🇻🇳 02 [家宽级] 1.9MB/s 850ms",
+        "🇨🇳 03 [家宽级] 1.9MB/s 2036ms",
+        "🇹🇼 04 [家宽级] 0.1MB/s 834ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 01 [家宽级] 65.5MB/s 4892ms",
-        "🇻🇳 02 [家宽级] 2.0MB/s 756ms"
+        "🇺🇸 01 [家宽级] 8.7MB/s 660ms",
+        "🇻🇳 02 [家宽级] 1.9MB/s 850ms",
+        "🇨🇳 03 [家宽级] 1.9MB/s 2036ms",
+        "🇹🇼 04 [家宽级] 0.1MB/s 834ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

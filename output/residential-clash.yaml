@@ -4,7 +4,33 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 65.5MB/s 4892ms
+- name: 🇺🇸 01 [家宽级] 8.7MB/s 660ms
+  server: 104.21.70.21
+  port: 8080
+  udp: true
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+- name: 🇻🇳 02 [家宽级] 1.9MB/s 850ms
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇳 03 [家宽级] 1.9MB/s 2036ms
+  server: guangzhou.ednovas.life
+  port: 22222
+  udp: true
+  type: vmess
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
+  alterId: 0
+  cipher: auto
+- name: 🇹🇼 04 [家宽级] 0.1MB/s 834ms
   server: 154.9.247.40
   port: 443
   udp: true
@@ -16,27 +42,24 @@ proxies:
     public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇻🇳 02 [家宽级] 2.0MB/s 756ms
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 65.5MB/s 4892ms
-  - 🇻🇳 02 [家宽级] 2.0MB/s 756ms
+  - 🇺🇸 01 [家宽级] 8.7MB/s 660ms
+  - 🇻🇳 02 [家宽级] 1.9MB/s 850ms
+  - 🇨🇳 03 [家宽级] 1.9MB/s 2036ms
+  - 🇹🇼 04 [家宽级] 0.1MB/s 834ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 65.5MB/s 4892ms
-  - 🇻🇳 02 [家宽级] 2.0MB/s 756ms
+  - 🇺🇸 01 [家宽级] 8.7MB/s 660ms
+  - 🇻🇳 02 [家宽级] 1.9MB/s 850ms
+  - 🇨🇳 03 [家宽级] 1.9MB/s 2036ms
+  - 🇹🇼 04 [家宽级] 0.1MB/s 834ms
 rules:
 - MATCH,PROXIES
