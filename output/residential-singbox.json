@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇧 01 [家宽级] 5.2MB/s 4331ms",
+      "tag": "🇬🇧 01 [家宽级] 3.2MB/s 598ms",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -25,8 +25,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 02 [家宽级] 2.2MB/s 834ms",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "trojan",
-      "tag": "🇹🇼 02 [家宽级] 3.6MB/s 926ms",
+      "tag": "🇹🇼 03 [家宽级] 2.0MB/s 958ms",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -37,30 +45,22 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 03 [家宽级] 2.0MB/s 849ms",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 01 [家宽级] 5.2MB/s 4331ms",
-        "🇹🇼 02 [家宽级] 3.6MB/s 926ms",
-        "🇻🇳 03 [家宽级] 2.0MB/s 849ms"
+        "🇬🇧 01 [家宽级] 3.2MB/s 598ms",
+        "🇻🇳 02 [家宽级] 2.2MB/s 834ms",
+        "🇹🇼 03 [家宽级] 2.0MB/s 958ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 01 [家宽级] 5.2MB/s 4331ms",
-        "🇹🇼 02 [家宽级] 3.6MB/s 926ms",
-        "🇻🇳 03 [家宽级] 2.0MB/s 849ms"
+        "🇬🇧 01 [家宽级] 3.2MB/s 598ms",
+        "🇻🇳 02 [家宽级] 2.2MB/s 834ms",
+        "🇹🇼 03 [家宽级] 2.0MB/s 958ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
