@@ -4,29 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇹🇼 01 [家宽级] 63.4MB/s 5837ms",
-      "server": "154.9.247.40",
-      "server_port": 443,
-      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
-          "short_id": "67e88077ab331caa"
-        }
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "🇹🇼 02 [家宽级] 3.6MB/s 888ms",
+      "tag": "🇹🇼 01 [家宽级] 3.6MB/s 975ms",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -41,16 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 01 [家宽级] 63.4MB/s 5837ms",
-        "🇹🇼 02 [家宽级] 3.6MB/s 888ms"
+        "🇹🇼 01 [家宽级] 3.6MB/s 975ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 01 [家宽级] 63.4MB/s 5837ms",
-        "🇹🇼 02 [家宽级] 3.6MB/s 888ms"
+        "🇹🇼 01 [家宽级] 3.6MB/s 975ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 01 [家宽级] 3.5MB/s 673ms
+- name: 🇬🇧 01 [家宽级] 3.9MB/s 1523ms
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -16,8 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 02 [家宽级] 3.5MB/s 718ms
+  client-fingerprint: random
+- name: 🇬🇧 02 [家宽级] 3.0MB/s 681ms
   server: 46.202.82.139
   port: 8443
   udp: true
@@ -35,14 +35,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 01 [家宽级] 3.5MB/s 673ms
-  - 🇬🇧 02 [家宽级] 3.5MB/s 718ms
+  - 🇬🇧 01 [家宽级] 3.9MB/s 1523ms
+  - 🇬🇧 02 [家宽级] 3.0MB/s 681ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 01 [家宽级] 3.5MB/s 673ms
-  - 🇬🇧 02 [家宽级] 3.5MB/s 718ms
+  - 🇬🇧 01 [家宽级] 3.9MB/s 1523ms
+  - 🇬🇧 02 [家宽级] 3.0MB/s 681ms
 rules:
 - MATCH,PROXIES

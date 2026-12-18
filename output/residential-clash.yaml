@@ -4,69 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 63.4MB/s 5837ms
-  server: 154.9.247.40
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 02 [家宽级] 3.5MB/s 673ms
-  server: 87.82.61.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 03 [家宽级] 3.5MB/s 718ms
-  server: 46.202.82.139
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
-    short-id: c9aeca4f
-  servername: v1-dy.ixigua.com
-  client-fingerprint: safari
-- name: 🇹🇼 04 [家宽级] 3.6MB/s 888ms
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇻🇳 05 [家宽级] 2.3MB/s 1005ms
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇳 06 [家宽级] 2.1MB/s 1043ms
-  server: guangzhou.ednovas.life
-  port: 22222
-  udp: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
-- name: 🇺🇸 07 [家宽级] 0.2MB/s 2904ms
+- name: 🇺🇸 01 [家宽级] 7.7MB/s 360ms
   server: 66.132.239.9
   port: 1443
   udp: true
@@ -79,29 +17,76 @@ proxies:
     short-id: c0056ef5
   servername: v1-dy.ixigua.com
   client-fingerprint: firefox
+- name: 🇬🇧 02 [家宽级] 3.9MB/s 1523ms
+  server: 87.82.61.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇼 03 [家宽级] 3.6MB/s 975ms
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+- name: 🇬🇧 04 [家宽级] 3.0MB/s 681ms
+  server: 46.202.82.139
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
+    short-id: c9aeca4f
+  servername: v1-dy.ixigua.com
+  client-fingerprint: safari
+- name: 🇻🇳 05 [家宽级] 2.2MB/s 755ms
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇳 06 [家宽级] 2.0MB/s 6443ms
+  server: 27.42.148.3
+  port: 22222
+  udp: true
+  type: vmess
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 63.4MB/s 5837ms
-  - 🇬🇧 02 [家宽级] 3.5MB/s 673ms
-  - 🇬🇧 03 [家宽级] 3.5MB/s 718ms
-  - 🇹🇼 04 [家宽级] 3.6MB/s 888ms
-  - 🇻🇳 05 [家宽级] 2.3MB/s 1005ms
-  - 🇨🇳 06 [家宽级] 2.1MB/s 1043ms
-  - 🇺🇸 07 [家宽级] 0.2MB/s 2904ms
+  - 🇺🇸 01 [家宽级] 7.7MB/s 360ms
+  - 🇬🇧 02 [家宽级] 3.9MB/s 1523ms
+  - 🇹🇼 03 [家宽级] 3.6MB/s 975ms
+  - 🇬🇧 04 [家宽级] 3.0MB/s 681ms
+  - 🇻🇳 05 [家宽级] 2.2MB/s 755ms
+  - 🇨🇳 06 [家宽级] 2.0MB/s 6443ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 63.4MB/s 5837ms
-  - 🇬🇧 02 [家宽级] 3.5MB/s 673ms
-  - 🇬🇧 03 [家宽级] 3.5MB/s 718ms
-  - 🇹🇼 04 [家宽级] 3.6MB/s 888ms
-  - 🇻🇳 05 [家宽级] 2.3MB/s 1005ms
-  - 🇨🇳 06 [家宽级] 2.1MB/s 1043ms
-  - 🇺🇸 07 [家宽级] 0.2MB/s 2904ms
+  - 🇺🇸 01 [家宽级] 7.7MB/s 360ms
+  - 🇬🇧 02 [家宽级] 3.9MB/s 1523ms
+  - 🇹🇼 03 [家宽级] 3.6MB/s 975ms
+  - 🇬🇧 04 [家宽级] 3.0MB/s 681ms
+  - 🇻🇳 05 [家宽级] 2.2MB/s 755ms
+  - 🇨🇳 06 [家宽级] 2.0MB/s 6443ms
 rules:
 - MATCH,PROXIES
