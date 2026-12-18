@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 3.6MB/s 975ms
+- name: 🇹🇼 01 [家宽级] 3.6MB/s 926ms
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -17,12 +17,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 3.6MB/s 975ms
+  - 🇹🇼 01 [家宽级] 3.6MB/s 926ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 3.6MB/s 975ms
+  - 🇹🇼 01 [家宽级] 3.6MB/s 926ms
 rules:
 - MATCH,PROXIES
