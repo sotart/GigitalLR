@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 01 [家宽级] 3.6MB/s 2765ms
+- name: 🇬🇧 01 [家宽级] 54.6MB/s 6438ms
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -16,15 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇻🇳 02 [家宽级] 2.0MB/s 834ms
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 03 [家宽级] 1.8MB/s 1152ms
+  client-fingerprint: chrome
+- name: 🇹🇼 02 [家宽级] 4.3MB/s 964ms
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -32,34 +25,28 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇹🇼 04 [家宽级] 0.1MB/s 1545ms
-  server: 1.165.9.27
-  port: 443
+- name: 🇻🇳 03 [家宽级] 1.2MB/s 1304ms
+  server: 123.31.38.177
+  port: 19999
   udp: true
-  type: trojan
-  password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
-  sni: zephyr-tw2.bpca2026.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 01 [家宽级] 3.6MB/s 2765ms
-  - 🇻🇳 02 [家宽级] 2.0MB/s 834ms
-  - 🇹🇼 03 [家宽级] 1.8MB/s 1152ms
-  - 🇹🇼 04 [家宽级] 0.1MB/s 1545ms
+  - 🇬🇧 01 [家宽级] 54.6MB/s 6438ms
+  - 🇹🇼 02 [家宽级] 4.3MB/s 964ms
+  - 🇻🇳 03 [家宽级] 1.2MB/s 1304ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 01 [家宽级] 3.6MB/s 2765ms
-  - 🇻🇳 02 [家宽级] 2.0MB/s 834ms
-  - 🇹🇼 03 [家宽级] 1.8MB/s 1152ms
-  - 🇹🇼 04 [家宽级] 0.1MB/s 1545ms
+  - 🇬🇧 01 [家宽级] 54.6MB/s 6438ms
+  - 🇹🇼 02 [家宽级] 4.3MB/s 964ms
+  - 🇻🇳 03 [家宽级] 1.2MB/s 1304ms
 rules:
 - MATCH,PROXIES
