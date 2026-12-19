@@ -5,42 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇸 01 [家宽级] 23.7MB/s 608ms",
-      "server": "saas.sin.fan",
-      "server_port": 443,
-      "uuid": "649781be-b5c8-431d-ba29-b535542d102c",
-      "tls": {
-        "enabled": true,
-        "server_name": "8a4cf836.ys1.ccwu.cc",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "8a4cf836.ys1.ccwu.cc"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 02 [家宽级] 5.8MB/s 1542ms",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 03 [家宽级] 2.9MB/s 1013ms",
+      "tag": "🇬🇧 01 [家宽级] 4.8MB/s 1357ms",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -60,8 +25,20 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 02 [家宽级] 2.5MB/s 1293ms",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 04 [家宽级] 1.7MB/s 2096ms",
+      "tag": "🇻🇳 03 [家宽级] 1.4MB/s 1493ms",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -72,20 +49,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 01 [家宽级] 23.7MB/s 608ms",
-        "🇹🇼 02 [家宽级] 5.8MB/s 1542ms",
-        "🇬🇧 03 [家宽级] 2.9MB/s 1013ms",
-        "🇻🇳 04 [家宽级] 1.7MB/s 2096ms"
+        "🇬🇧 01 [家宽级] 4.8MB/s 1357ms",
+        "🇹🇼 02 [家宽级] 2.5MB/s 1293ms",
+        "🇻🇳 03 [家宽级] 1.4MB/s 1493ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 01 [家宽级] 23.7MB/s 608ms",
-        "🇹🇼 02 [家宽级] 5.8MB/s 1542ms",
-        "🇬🇧 03 [家宽级] 2.9MB/s 1013ms",
-        "🇻🇳 04 [家宽级] 1.7MB/s 2096ms"
+        "🇬🇧 01 [家宽级] 4.8MB/s 1357ms",
+        "🇹🇼 02 [家宽级] 2.5MB/s 1293ms",
+        "🇻🇳 03 [家宽级] 1.4MB/s 1493ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
