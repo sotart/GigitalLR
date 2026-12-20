@@ -5,7 +5,28 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇧 01 [家宽级] 6.7MB/s 760ms",
+      "tag": "🇹🇼 01 [家宽级] 57.7MB/s 4199ms",
+      "server": "154.9.247.40",
+      "server_port": 443,
+      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+          "short_id": "67e88077ab331caa"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 02 [家宽级] 6.5MB/s 2036ms",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -25,16 +46,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇼 02 [家宽级] 2.5MB/s 930ms",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21037,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
-    },
-    {
       "type": "trojan",
-      "tag": "🇹🇼 03 [家宽级] 2.1MB/s 1308ms",
+      "tag": "🇹🇼 03 [家宽级] 4.6MB/s 1756ms",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -46,54 +59,31 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇻🇳 04 [家宽级] 2.0MB/s 1115ms",
+      "tag": "🇻🇳 04 [家宽级] 1.8MB/s 1390ms",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "🇹🇼 05 [家宽级] 0.1MB/s 1714ms",
-      "server": "154.9.247.40",
-      "server_port": 443,
-      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
-          "short_id": "67e88077ab331caa"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 01 [家宽级] 6.7MB/s 760ms",
-        "🇹🇼 02 [家宽级] 2.5MB/s 930ms",
-        "🇹🇼 03 [家宽级] 2.1MB/s 1308ms",
-        "🇻🇳 04 [家宽级] 2.0MB/s 1115ms",
-        "🇹🇼 05 [家宽级] 0.1MB/s 1714ms"
+        "🇹🇼 01 [家宽级] 57.7MB/s 4199ms",
+        "🇬🇧 02 [家宽级] 6.5MB/s 2036ms",
+        "🇹🇼 03 [家宽级] 4.6MB/s 1756ms",
+        "🇻🇳 04 [家宽级] 1.8MB/s 1390ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 01 [家宽级] 6.7MB/s 760ms",
-        "🇹🇼 02 [家宽级] 2.5MB/s 930ms",
-        "🇹🇼 03 [家宽级] 2.1MB/s 1308ms",
-        "🇻🇳 04 [家宽级] 2.0MB/s 1115ms",
-        "🇹🇼 05 [家宽级] 0.1MB/s 1714ms"
+        "🇹🇼 01 [家宽级] 57.7MB/s 4199ms",
+        "🇬🇧 02 [家宽级] 6.5MB/s 2036ms",
+        "🇹🇼 03 [家宽级] 4.6MB/s 1756ms",
+        "🇻🇳 04 [家宽级] 1.8MB/s 1390ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
