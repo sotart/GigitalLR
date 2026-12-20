@@ -4,85 +4,160 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 01 [S级] 20.8MB/s 139ms
-  server: 167.88.61.119
+- name: 🇺🇸 01 [S级] 22.9MB/s 141ms
+  server: 23.154.136.117
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 02 [S级] 27.4MB/s 184ms
-  server: 45.89.173.210
+- name: 🇺🇸 02 [S级] 12.6MB/s 147ms
+  server: 38.91.101.50
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 03 [S级] 35.0MB/s 204ms
-  server: 167.88.61.6
+- name: 🇺🇸 03 [S级] 13.9MB/s 174ms
+  server: 149.88.105.198
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 04 [S级] 12.5MB/s 211ms
-  server: 176.126.194.36
+- name: 🇺🇸 04 [S级] 7.2MB/s 172ms
+  server: 38.128.66.83
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 05 [S级] 24.6MB/s 224ms
-  server: 47.77.224.77
+- name: 🇺🇸 05 [S级] 21.4MB/s 172ms
+  server: 149.88.105.194
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 06 [S级] 15.5MB/s 177ms
+  server: 68.233.32.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 07 [S级] 16.3MB/s 183ms
+  server: 38.91.100.30
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 08 [S级] 18.6MB/s 132ms
+  server: 5.161.16.83
   port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇺🇸 06 [S级] 39.3MB/s 240ms
-  server: 185.122.130.9
+  type: vless
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  tls: true
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  servername: www.oracle.com
+  client-fingerprint: random
+- name: 🇺🇸 09 [S级] 24.2MB/s 205ms
+  server: 172.111.38.237
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 07 [S级] 10.2MB/s 267ms
-  server: 173.232.182.117
+- name: 🇺🇸 10 [S级] 17.7MB/s 207ms
+  server: 142.202.48.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 08 [S级] 16.8MB/s 272ms
-  server: 79.110.54.250
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇺🇸 09 [S级] 7.8MB/s 279ms
-  server: 38.64.138.67
+- name: 🇺🇸 11 [S级] 11.8MB/s 213ms
+  server: 23.154.136.113
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 10 [S级] 24.6MB/s 286ms
-  server: 167.88.61.111
+- name: 🇺🇸 12 [S级] 13.3MB/s 219ms
+  server: 38.91.100.224
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 11 [S级] 6.4MB/s 288ms
-  server: 38.114.121.185
+- name: 🇺🇸 13 [S级] 5.1MB/s 218ms
+  server: 162.251.60.11
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 12 [S级] 39.7MB/s 290ms
-  server: 176.126.194.34
+- name: 🇺🇸 14 [S级] 19.2MB/s 222ms
+  server: 38.128.66.21
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 15 [S级] 19.6MB/s 221ms
+  server: 67.220.95.43
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 16 [S级] 8.0MB/s 221ms
+  server: 173.232.182.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 17 [S级] 13.7MB/s 225ms
+  server: 67.220.85.149
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 18 [S级] 45.6MB/s 224ms
+  server: 67.220.73.211
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 19 [S级] 26.0MB/s 228ms
+  server: 172.111.36.163
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 20 [S级] 25.3MB/s 239ms
+  server: 152.233.17.98
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 21 [S级] 18.6MB/s 244ms
+  server: 38.64.138.217
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 22 [S级] 15.2MB/s 247ms
+  server: 176.116.32.7
   port: 52014
   udp: true
   type: vless
@@ -94,206 +169,262 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇸 13 [S级] 6.9MB/s 295ms
-  server: 176.126.194.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 14 [S级] 5.2MB/s 304ms
-  server: 67.220.85.198
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 15 [S级] 5.8MB/s 310ms
-  server: 158.173.6.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 16 [S级] 8.5MB/s 315ms
-  server: 68.67.199.225
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 17 [S级] 8.0MB/s 315ms
-  server: 151.242.20.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 18 [S级] 9.2MB/s 318ms
-  server: 173.232.182.162
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 19 [S级] 30.1MB/s 320ms
-  server: 176.126.194.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇺🇸 20 [S级] 22.8MB/s 329ms
-  server: 38.128.66.26
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 21 [S级] 12.3MB/s 333ms
-  server: 173.232.182.160
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇺🇸 22 [S级] 5.7MB/s 337ms
-  server: 76.9.109.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 23 [S级] 15.1MB/s 340ms
-  server: 169.197.141.213
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 24 [S级] 10.6MB/s 343ms
-  server: 162.251.60.11
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 25 [S级] 5.0MB/s 342ms
-  server: 79.110.53.2
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 26 [S级] 5.1MB/s 347ms
-  server: 142.202.48.122
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 27 [S级] 16.3MB/s 326ms
-  server: 129.146.93.145
+- name: 🇺🇸 23 [S级] 26.3MB/s 248ms
+  server: 38.125.120.177
   port: 443
   udp: true
-  type: hysteria2
-  password: 2621ab20b7e37eedec887eb440063566
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇺🇸 28 [S级] 5.8MB/s 349ms
+  type: vless
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇺🇸 24 [S级] 4.9MB/s 232ms
+  server: 38.64.138.119
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 25 [S级] 13.6MB/s 266ms
+  server: 38.91.100.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 26 [S级] 11.2MB/s 266ms
+  server: 38.114.121.185
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 27 [S级] 38.7MB/s 266ms
+  server: 200.102.179.179
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇺🇸 28 [S级] 16.2MB/s 268ms
+  server: 68.67.199.108
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 29 [S级] 12.6MB/s 270ms
+  server: 142.202.48.119
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 30 [S级] 13.5MB/s 276ms
+  server: 38.128.66.142
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 31 [S级] 8.9MB/s 282ms
+  server: 139.64.164.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 32 [S级] 40.4MB/s 289ms
   server: 67.220.85.84
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 29 [S级] 7.2MB/s 349ms
-  server: 169.197.140.219
+- name: 🇺🇸 33 [S级] 12.3MB/s 293ms
+  server: 162.251.60.31
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 30 [S级] 7.3MB/s 352ms
-  server: 173.232.182.90
+- name: 🇺🇸 34 [S级] 64.2MB/s 296ms
+  server: 162.251.60.125
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 31 [S级] 9.9MB/s 352ms
-  server: 38.128.66.242
-  port: 19999
+- name: 🇺🇸 35 [S级] 12.9MB/s 306ms
+  server: 173.232.182.25
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 32 [S级] 7.3MB/s 352ms
-  server: 172.111.38.206
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 33 [S级] 50.8MB/s 352ms
-  server: 172.252.128.44
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇸 34 [S级] 7.0MB/s 353ms
-  server: 38.91.106.186
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇺🇸 36 [S级] 23.0MB/s 306ms
+  server: 38.64.138.45
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 35 [S级] 23.2MB/s 355ms
-  server: 47.77.192.143
+- name: 🇺🇸 37 [S级] 5.2MB/s 314ms
+  server: 76.9.109.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 38 [S级] 28.9MB/s 272ms
+  server: 148.72.132.155
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 39 [S级] 9.8MB/s 329ms
+  server: 76.9.109.52
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 40 [S级] 12.6MB/s 329ms
+  server: 173.232.182.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 41 [S级] 12.3MB/s 329ms
+  server: 139.64.164.118
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 42 [S级] 12.6MB/s 340ms
+  server: 68.67.199.225
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 43 [S级] 16.0MB/s 290ms
+  server: 148.72.132.151
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 44 [S级] 14.5MB/s 338ms
+  server: 68.67.199.223
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇺🇸 45 [S级] 7.7MB/s 343ms
+  server: 208.110.83.234
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 46 [S级] 15.1MB/s 346ms
+  server: 148.72.132.153
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 47 [S级] 12.7MB/s 353ms
+  server: 69.197.129.51
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 48 [S级] 13.1MB/s 352ms
+  server: 173.232.182.162
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 49 [S级] 9.9MB/s 358ms
+  server: 139.64.165.32
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 50 [S级] 7.0MB/s 358ms
+  server: 76.9.109.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 51 [S级] 19.7MB/s 358ms
+  server: 68.233.32.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 52 [S级] 7.1MB/s 366ms
+  server: 173.232.182.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 53 [S级] 9.1MB/s 345ms
+  server: 3.16.50.88
   port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇺🇸 36 [S级] 6.8MB/s 356ms
-  server: 67.220.73.27
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: off,us
+  skip-cert-verify: true
+- name: 🇺🇸 54 [S级] 18.5MB/s 127ms
+  server: 38.91.100.228
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 37 [S级] 26.4MB/s 357ms
-  server: 67.220.85.149
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 38 [S级] 7.1MB/s 361ms
-  server: 38.128.66.119
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 39 [S级] 14.1MB/s 363ms
+- name: 🇺🇸 55 [S级] 17.0MB/s 372ms
   server: 50.3.39.16
   port: 52014
   udp: true
@@ -306,15 +437,22 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇸 40 [S级] 5.9MB/s 364ms
-  server: 152.233.17.98
+- name: 🇺🇸 56 [S级] 6.9MB/s 371ms
+  server: 176.126.194.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 41 [S级] 19.6MB/s 365ms
-  server: 176.126.194.16
+- name: 🇺🇸 57 [S级] 18.1MB/s 371ms
+  server: 142.202.48.122
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 58 [S级] 13.6MB/s 370ms
+  server: 173.232.182.79
   port: 52014
   udp: true
   type: vless
@@ -325,238 +463,173 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇺🇸 42 [S级] 21.7MB/s 366ms
-  server: 38.128.66.70
+  client-fingerprint: random
+- name: 🇺🇸 59 [S级] 16.3MB/s 374ms
+  server: 62.169.132.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 60 [S级] 8.2MB/s 375ms
+  server: 185.242.5.122
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 43 [S级] 9.3MB/s 366ms
-  server: 38.128.66.106
+- name: 🇺🇸 61 [S级] 17.3MB/s 375ms
+  server: 172.111.38.55
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 62 [S级] 16.0MB/s 378ms
+  server: 67.220.73.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 44 [S级] 10.1MB/s 367ms
-  server: 216.152.155.211
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 45 [S级] 9.7MB/s 375ms
-  server: 162.251.60.125
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 46 [S级] 6.5MB/s 384ms
-  server: 38.91.101.50
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 47 [S级] 15.1MB/s 384ms
-  server: 167.88.63.74
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 48 [S级] 8.6MB/s 392ms
-  server: 148.72.132.153
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 49 [S级] 6.0MB/s 389ms
-  server: 142.202.48.81
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 50 [S级] 8.7MB/s 393ms
-  server: 69.197.129.51
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 51 [S级] 9.2MB/s 400ms
-  server: 38.128.66.142
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 52 [S级] 5.7MB/s 355ms
-  server: 47.251.252.188
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇺🇸 53 [S级] 20.3MB/s 244ms
-  server: 172.235.32.253
-  port: 443
+- name: 🇬🇧 63 [S级] 6.4MB/s 378ms
+  server: 57.129.131.200
+  port: 4443
   udp: true
   type: vless
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  tls: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 54 [S级] 42.1MB/s 275ms
-  server: 172.235.50.209
-  port: 443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇺🇸 64 [S级] 38.8MB/s 379ms
+  server: 68.67.199.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 65 [S级] 7.6MB/s 378ms
+  server: 167.88.61.111
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 66 [S级] 52.0MB/s 376ms
+  server: 67.220.74.12
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 67 [S级] 15.0MB/s 380ms
+  server: 38.91.106.186
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 68 [S级] 13.3MB/s 381ms
+  server: 23.154.136.231
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 69 [S级] 21.0MB/s 380ms
+  server: 169.197.140.219
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 70 [S级] 13.1MB/s 385ms
+  server: 67.220.71.53
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 71 [S级] 7.0MB/s 387ms
+  server: 176.126.194.25
+  port: 52014
   udp: true
   type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  servername: itunes.apple.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇺🇸 72 [S级] 11.4MB/s 390ms
+  server: 139.64.165.94
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 73 [S级] 19.9MB/s 399ms
+  server: 193.151.160.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 74 [S级] 9.1MB/s 399ms
+  server: 38.64.138.25
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 75 [S级] 11.0MB/s 302ms
+  server: 3h-unitedstates1.09vpn.com
+  port: 80
+  udp: true
+  type: vless
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
   network: ws
   ws-opts:
-    path: /ws
+    path: /vless/
     headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 55 [S级] 8.0MB/s 328ms
-  server: 172.111.36.89
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 56 [S级] 4.2MB/s 297ms
-  server: 62.169.132.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 57 [S级] 22.6MB/s 321ms
-  server: 173.244.56.9
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇨🇦 58 [S级] 7.8MB/s 330ms
+      Host: 3h-unitedstates1.09vpn.com
+- name: 🇨🇦 76 [S级] 23.0MB/s 222ms
   server: 178.93.212.108
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 59 [S级] 7.1MB/s 385ms
+- name: 🇺🇸 77 [S级] 4.6MB/s 361ms
+  server: 47.77.192.143
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇳🇱 78 [S级] 4.6MB/s 382ms
+  server: 82.38.31.61
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇺🇸 79 [S级] 17.9MB/s 300ms
   server: 23.108.41.71
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 60 [S级] 4.1MB/s 354ms
-  server: 176.126.194.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇸 61 [S级] 12.8MB/s 400ms
-  server: 172.236.241.130
-  port: 443
-  udp: true
-  type: vless
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
-  tls: true
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 62 [S级] 45.1MB/s 395ms
-  server: 176.116.32.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 63 [S级] 7.1MB/s 389ms
-  server: 23.82.138.28
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 64 [S级] 4.0MB/s 351ms
-  server: 45.86.49.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇸 65 [S级] 3.9MB/s 371ms
-  server: 38.128.66.83
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇸 66 [S级] 3.5MB/s 328ms
-  server: 200.102.179.179
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇺🇸 67 [S级] 3.5MB/s 400ms
-  server: 38.64.138.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 68 [S级] 3.4MB/s 398ms
-  server: 38.91.100.224
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 69 [S级] 3.0MB/s 358ms
-  server: 176.126.194.43
+- name: 🇺🇸 80 [S级] 16.8MB/s 279ms
+  server: 176.116.32.16
   port: 52014
   udp: true
   type: vless
@@ -568,153 +641,271 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇺🇸 81 [S级] 4.3MB/s 303ms
+  server: 38.64.138.67
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 82 [S级] 19.1MB/s 304ms
+  server: 176.116.32.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 83 [S级] 4.4MB/s 388ms
+  server: 151.242.31.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 84 [S级] 4.2MB/s 342ms
+  server: 67.220.85.175
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 85 [S级] 3.5MB/s 207ms
+  server: 216.152.155.211
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 86 [S级] 4.6MB/s 343ms
+  server: 89.222.112.204
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 87 [S级] 3.1MB/s 197ms
+  server: 68.67.199.144
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 88 [S级] 3.1MB/s 248ms
+  server: 173.232.182.88
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 89 [S级] 3.1MB/s 312ms
+  server: 79.110.53.234
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 90 [S级] 3.2MB/s 384ms
+  server: 38.128.66.119
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 01 [S级] 20.8MB/s 139ms
-  - 🇺🇸 02 [S级] 27.4MB/s 184ms
-  - 🇺🇸 03 [S级] 35.0MB/s 204ms
-  - 🇺🇸 04 [S级] 12.5MB/s 211ms
-  - 🇺🇸 05 [S级] 24.6MB/s 224ms
-  - 🇺🇸 06 [S级] 39.3MB/s 240ms
-  - 🇺🇸 07 [S级] 10.2MB/s 267ms
-  - 🇺🇸 08 [S级] 16.8MB/s 272ms
-  - 🇺🇸 09 [S级] 7.8MB/s 279ms
-  - 🇺🇸 10 [S级] 24.6MB/s 286ms
-  - 🇺🇸 11 [S级] 6.4MB/s 288ms
-  - 🇺🇸 12 [S级] 39.7MB/s 290ms
-  - 🇺🇸 13 [S级] 6.9MB/s 295ms
-  - 🇺🇸 14 [S级] 5.2MB/s 304ms
-  - 🇺🇸 15 [S级] 5.8MB/s 310ms
-  - 🇺🇸 16 [S级] 8.5MB/s 315ms
-  - 🇲🇽 17 [S级] 8.0MB/s 315ms
-  - 🇺🇸 18 [S级] 9.2MB/s 318ms
-  - 🇺🇸 19 [S级] 30.1MB/s 320ms
-  - 🇺🇸 20 [S级] 22.8MB/s 329ms
-  - 🇺🇸 21 [S级] 12.3MB/s 333ms
-  - 🇺🇸 22 [S级] 5.7MB/s 337ms
-  - 🇺🇸 23 [S级] 15.1MB/s 340ms
-  - 🇺🇸 24 [S级] 10.6MB/s 343ms
-  - 🇺🇸 25 [S级] 5.0MB/s 342ms
-  - 🇺🇸 26 [S级] 5.1MB/s 347ms
-  - 🇺🇸 27 [S级] 16.3MB/s 326ms
-  - 🇺🇸 28 [S级] 5.8MB/s 349ms
-  - 🇺🇸 29 [S级] 7.2MB/s 349ms
-  - 🇺🇸 30 [S级] 7.3MB/s 352ms
-  - 🇺🇸 31 [S级] 9.9MB/s 352ms
-  - 🇺🇸 32 [S级] 7.3MB/s 352ms
-  - 🇺🇸 33 [S级] 50.8MB/s 352ms
-  - 🇺🇸 34 [S级] 7.0MB/s 353ms
-  - 🇺🇸 35 [S级] 23.2MB/s 355ms
-  - 🇺🇸 36 [S级] 6.8MB/s 356ms
-  - 🇺🇸 37 [S级] 26.4MB/s 357ms
-  - 🇺🇸 38 [S级] 7.1MB/s 361ms
-  - 🇺🇸 39 [S级] 14.1MB/s 363ms
-  - 🇺🇸 40 [S级] 5.9MB/s 364ms
-  - 🇺🇸 41 [S级] 19.6MB/s 365ms
-  - 🇺🇸 42 [S级] 21.7MB/s 366ms
-  - 🇺🇸 43 [S级] 9.3MB/s 366ms
-  - 🇺🇸 44 [S级] 10.1MB/s 367ms
-  - 🇺🇸 45 [S级] 9.7MB/s 375ms
-  - 🇺🇸 46 [S级] 6.5MB/s 384ms
-  - 🇺🇸 47 [S级] 15.1MB/s 384ms
-  - 🇺🇸 48 [S级] 8.6MB/s 392ms
-  - 🇺🇸 49 [S级] 6.0MB/s 389ms
-  - 🇺🇸 50 [S级] 8.7MB/s 393ms
-  - 🇺🇸 51 [S级] 9.2MB/s 400ms
-  - 🇺🇸 52 [S级] 5.7MB/s 355ms
-  - 🇺🇸 53 [S级] 20.3MB/s 244ms
-  - 🇺🇸 54 [S级] 42.1MB/s 275ms
-  - 🇺🇸 55 [S级] 8.0MB/s 328ms
-  - 🇺🇸 56 [S级] 4.2MB/s 297ms
-  - 🇺🇸 57 [S级] 22.6MB/s 321ms
-  - 🇨🇦 58 [S级] 7.8MB/s 330ms
-  - 🇺🇸 59 [S级] 7.1MB/s 385ms
-  - 🇺🇸 60 [S级] 4.1MB/s 354ms
-  - 🇺🇸 61 [S级] 12.8MB/s 400ms
-  - 🇺🇸 62 [S级] 45.1MB/s 395ms
-  - 🇺🇸 63 [S级] 7.1MB/s 389ms
-  - 🇺🇸 64 [S级] 4.0MB/s 351ms
-  - 🇺🇸 65 [S级] 3.9MB/s 371ms
-  - 🇺🇸 66 [S级] 3.5MB/s 328ms
-  - 🇺🇸 67 [S级] 3.5MB/s 400ms
-  - 🇺🇸 68 [S级] 3.4MB/s 398ms
-  - 🇺🇸 69 [S级] 3.0MB/s 358ms
+  - 🇺🇸 01 [S级] 22.9MB/s 141ms
+  - 🇺🇸 02 [S级] 12.6MB/s 147ms
+  - 🇺🇸 03 [S级] 13.9MB/s 174ms
+  - 🇺🇸 04 [S级] 7.2MB/s 172ms
+  - 🇺🇸 05 [S级] 21.4MB/s 172ms
+  - 🇺🇸 06 [S级] 15.5MB/s 177ms
+  - 🇺🇸 07 [S级] 16.3MB/s 183ms
+  - 🇺🇸 08 [S级] 18.6MB/s 132ms
+  - 🇺🇸 09 [S级] 24.2MB/s 205ms
+  - 🇺🇸 10 [S级] 17.7MB/s 207ms
+  - 🇺🇸 11 [S级] 11.8MB/s 213ms
+  - 🇺🇸 12 [S级] 13.3MB/s 219ms
+  - 🇺🇸 13 [S级] 5.1MB/s 218ms
+  - 🇺🇸 14 [S级] 19.2MB/s 222ms
+  - 🇺🇸 15 [S级] 19.6MB/s 221ms
+  - 🇺🇸 16 [S级] 8.0MB/s 221ms
+  - 🇺🇸 17 [S级] 13.7MB/s 225ms
+  - 🇺🇸 18 [S级] 45.6MB/s 224ms
+  - 🇺🇸 19 [S级] 26.0MB/s 228ms
+  - 🇺🇸 20 [S级] 25.3MB/s 239ms
+  - 🇺🇸 21 [S级] 18.6MB/s 244ms
+  - 🇺🇸 22 [S级] 15.2MB/s 247ms
+  - 🇺🇸 23 [S级] 26.3MB/s 248ms
+  - 🇺🇸 24 [S级] 4.9MB/s 232ms
+  - 🇺🇸 25 [S级] 13.6MB/s 266ms
+  - 🇺🇸 26 [S级] 11.2MB/s 266ms
+  - 🇺🇸 27 [S级] 38.7MB/s 266ms
+  - 🇺🇸 28 [S级] 16.2MB/s 268ms
+  - 🇺🇸 29 [S级] 12.6MB/s 270ms
+  - 🇺🇸 30 [S级] 13.5MB/s 276ms
+  - 🇺🇸 31 [S级] 8.9MB/s 282ms
+  - 🇺🇸 32 [S级] 40.4MB/s 289ms
+  - 🇺🇸 33 [S级] 12.3MB/s 293ms
+  - 🇺🇸 34 [S级] 64.2MB/s 296ms
+  - 🇺🇸 35 [S级] 12.9MB/s 306ms
+  - 🇺🇸 36 [S级] 23.0MB/s 306ms
+  - 🇺🇸 37 [S级] 5.2MB/s 314ms
+  - 🇺🇸 38 [S级] 28.9MB/s 272ms
+  - 🇺🇸 39 [S级] 9.8MB/s 329ms
+  - 🇺🇸 40 [S级] 12.6MB/s 329ms
+  - 🇺🇸 41 [S级] 12.3MB/s 329ms
+  - 🇺🇸 42 [S级] 12.6MB/s 340ms
+  - 🇺🇸 43 [S级] 16.0MB/s 290ms
+  - 🇺🇸 44 [S级] 14.5MB/s 338ms
+  - 🇺🇸 45 [S级] 7.7MB/s 343ms
+  - 🇺🇸 46 [S级] 15.1MB/s 346ms
+  - 🇺🇸 47 [S级] 12.7MB/s 353ms
+  - 🇺🇸 48 [S级] 13.1MB/s 352ms
+  - 🇺🇸 49 [S级] 9.9MB/s 358ms
+  - 🇺🇸 50 [S级] 7.0MB/s 358ms
+  - 🇺🇸 51 [S级] 19.7MB/s 358ms
+  - 🇺🇸 52 [S级] 7.1MB/s 366ms
+  - 🇺🇸 53 [S级] 9.1MB/s 345ms
+  - 🇺🇸 54 [S级] 18.5MB/s 127ms
+  - 🇺🇸 55 [S级] 17.0MB/s 372ms
+  - 🇺🇸 56 [S级] 6.9MB/s 371ms
+  - 🇺🇸 57 [S级] 18.1MB/s 371ms
+  - 🇺🇸 58 [S级] 13.6MB/s 370ms
+  - 🇺🇸 59 [S级] 16.3MB/s 374ms
+  - 🇺🇸 60 [S级] 8.2MB/s 375ms
+  - 🇺🇸 61 [S级] 17.3MB/s 375ms
+  - 🇺🇸 62 [S级] 16.0MB/s 378ms
+  - 🇬🇧 63 [S级] 6.4MB/s 378ms
+  - 🇺🇸 64 [S级] 38.8MB/s 379ms
+  - 🇺🇸 65 [S级] 7.6MB/s 378ms
+  - 🇺🇸 66 [S级] 52.0MB/s 376ms
+  - 🇺🇸 67 [S级] 15.0MB/s 380ms
+  - 🇺🇸 68 [S级] 13.3MB/s 381ms
+  - 🇺🇸 69 [S级] 21.0MB/s 380ms
+  - 🇺🇸 70 [S级] 13.1MB/s 385ms
+  - 🇺🇸 71 [S级] 7.0MB/s 387ms
+  - 🇺🇸 72 [S级] 11.4MB/s 390ms
+  - 🇺🇸 73 [S级] 19.9MB/s 399ms
+  - 🇺🇸 74 [S级] 9.1MB/s 399ms
+  - 🇺🇸 75 [S级] 11.0MB/s 302ms
+  - 🇨🇦 76 [S级] 23.0MB/s 222ms
+  - 🇺🇸 77 [S级] 4.6MB/s 361ms
+  - 🇳🇱 78 [S级] 4.6MB/s 382ms
+  - 🇺🇸 79 [S级] 17.9MB/s 300ms
+  - 🇺🇸 80 [S级] 16.8MB/s 279ms
+  - 🇺🇸 81 [S级] 4.3MB/s 303ms
+  - 🇺🇸 82 [S级] 19.1MB/s 304ms
+  - 🇩🇪 83 [S级] 4.4MB/s 388ms
+  - 🇺🇸 84 [S级] 4.2MB/s 342ms
+  - 🇺🇸 85 [S级] 3.5MB/s 207ms
+  - 🇳🇱 86 [S级] 4.6MB/s 343ms
+  - 🇺🇸 87 [S级] 3.1MB/s 197ms
+  - 🇺🇸 88 [S级] 3.1MB/s 248ms
+  - 🇺🇸 89 [S级] 3.1MB/s 312ms
+  - 🇺🇸 90 [S级] 3.2MB/s 384ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 01 [S级] 20.8MB/s 139ms
-  - 🇺🇸 02 [S级] 27.4MB/s 184ms
-  - 🇺🇸 03 [S级] 35.0MB/s 204ms
-  - 🇺🇸 04 [S级] 12.5MB/s 211ms
-  - 🇺🇸 05 [S级] 24.6MB/s 224ms
-  - 🇺🇸 06 [S级] 39.3MB/s 240ms
-  - 🇺🇸 07 [S级] 10.2MB/s 267ms
-  - 🇺🇸 08 [S级] 16.8MB/s 272ms
-  - 🇺🇸 09 [S级] 7.8MB/s 279ms
-  - 🇺🇸 10 [S级] 24.6MB/s 286ms
-  - 🇺🇸 11 [S级] 6.4MB/s 288ms
-  - 🇺🇸 12 [S级] 39.7MB/s 290ms
-  - 🇺🇸 13 [S级] 6.9MB/s 295ms
-  - 🇺🇸 14 [S级] 5.2MB/s 304ms
-  - 🇺🇸 15 [S级] 5.8MB/s 310ms
-  - 🇺🇸 16 [S级] 8.5MB/s 315ms
-  - 🇲🇽 17 [S级] 8.0MB/s 315ms
-  - 🇺🇸 18 [S级] 9.2MB/s 318ms
-  - 🇺🇸 19 [S级] 30.1MB/s 320ms
-  - 🇺🇸 20 [S级] 22.8MB/s 329ms
-  - 🇺🇸 21 [S级] 12.3MB/s 333ms
-  - 🇺🇸 22 [S级] 5.7MB/s 337ms
-  - 🇺🇸 23 [S级] 15.1MB/s 340ms
-  - 🇺🇸 24 [S级] 10.6MB/s 343ms
-  - 🇺🇸 25 [S级] 5.0MB/s 342ms
-  - 🇺🇸 26 [S级] 5.1MB/s 347ms
-  - 🇺🇸 27 [S级] 16.3MB/s 326ms
-  - 🇺🇸 28 [S级] 5.8MB/s 349ms
-  - 🇺🇸 29 [S级] 7.2MB/s 349ms
-  - 🇺🇸 30 [S级] 7.3MB/s 352ms
-  - 🇺🇸 31 [S级] 9.9MB/s 352ms
-  - 🇺🇸 32 [S级] 7.3MB/s 352ms
-  - 🇺🇸 33 [S级] 50.8MB/s 352ms
-  - 🇺🇸 34 [S级] 7.0MB/s 353ms
-  - 🇺🇸 35 [S级] 23.2MB/s 355ms
-  - 🇺🇸 36 [S级] 6.8MB/s 356ms
-  - 🇺🇸 37 [S级] 26.4MB/s 357ms
-  - 🇺🇸 38 [S级] 7.1MB/s 361ms
-  - 🇺🇸 39 [S级] 14.1MB/s 363ms
-  - 🇺🇸 40 [S级] 5.9MB/s 364ms
-  - 🇺🇸 41 [S级] 19.6MB/s 365ms
-  - 🇺🇸 42 [S级] 21.7MB/s 366ms
-  - 🇺🇸 43 [S级] 9.3MB/s 366ms
-  - 🇺🇸 44 [S级] 10.1MB/s 367ms
-  - 🇺🇸 45 [S级] 9.7MB/s 375ms
-  - 🇺🇸 46 [S级] 6.5MB/s 384ms
-  - 🇺🇸 47 [S级] 15.1MB/s 384ms
-  - 🇺🇸 48 [S级] 8.6MB/s 392ms
-  - 🇺🇸 49 [S级] 6.0MB/s 389ms
-  - 🇺🇸 50 [S级] 8.7MB/s 393ms
-  - 🇺🇸 51 [S级] 9.2MB/s 400ms
-  - 🇺🇸 52 [S级] 5.7MB/s 355ms
-  - 🇺🇸 53 [S级] 20.3MB/s 244ms
-  - 🇺🇸 54 [S级] 42.1MB/s 275ms
-  - 🇺🇸 55 [S级] 8.0MB/s 328ms
-  - 🇺🇸 56 [S级] 4.2MB/s 297ms
-  - 🇺🇸 57 [S级] 22.6MB/s 321ms
-  - 🇨🇦 58 [S级] 7.8MB/s 330ms
-  - 🇺🇸 59 [S级] 7.1MB/s 385ms
-  - 🇺🇸 60 [S级] 4.1MB/s 354ms
-  - 🇺🇸 61 [S级] 12.8MB/s 400ms
-  - 🇺🇸 62 [S级] 45.1MB/s 395ms
-  - 🇺🇸 63 [S级] 7.1MB/s 389ms
-  - 🇺🇸 64 [S级] 4.0MB/s 351ms
-  - 🇺🇸 65 [S级] 3.9MB/s 371ms
-  - 🇺🇸 66 [S级] 3.5MB/s 328ms
-  - 🇺🇸 67 [S级] 3.5MB/s 400ms
-  - 🇺🇸 68 [S级] 3.4MB/s 398ms
-  - 🇺🇸 69 [S级] 3.0MB/s 358ms
+  - 🇺🇸 01 [S级] 22.9MB/s 141ms
+  - 🇺🇸 02 [S级] 12.6MB/s 147ms
+  - 🇺🇸 03 [S级] 13.9MB/s 174ms
+  - 🇺🇸 04 [S级] 7.2MB/s 172ms
+  - 🇺🇸 05 [S级] 21.4MB/s 172ms
+  - 🇺🇸 06 [S级] 15.5MB/s 177ms
+  - 🇺🇸 07 [S级] 16.3MB/s 183ms
+  - 🇺🇸 08 [S级] 18.6MB/s 132ms
+  - 🇺🇸 09 [S级] 24.2MB/s 205ms
+  - 🇺🇸 10 [S级] 17.7MB/s 207ms
+  - 🇺🇸 11 [S级] 11.8MB/s 213ms
+  - 🇺🇸 12 [S级] 13.3MB/s 219ms
+  - 🇺🇸 13 [S级] 5.1MB/s 218ms
+  - 🇺🇸 14 [S级] 19.2MB/s 222ms
+  - 🇺🇸 15 [S级] 19.6MB/s 221ms
+  - 🇺🇸 16 [S级] 8.0MB/s 221ms
+  - 🇺🇸 17 [S级] 13.7MB/s 225ms
+  - 🇺🇸 18 [S级] 45.6MB/s 224ms
+  - 🇺🇸 19 [S级] 26.0MB/s 228ms
+  - 🇺🇸 20 [S级] 25.3MB/s 239ms
+  - 🇺🇸 21 [S级] 18.6MB/s 244ms
+  - 🇺🇸 22 [S级] 15.2MB/s 247ms
+  - 🇺🇸 23 [S级] 26.3MB/s 248ms
+  - 🇺🇸 24 [S级] 4.9MB/s 232ms
+  - 🇺🇸 25 [S级] 13.6MB/s 266ms
+  - 🇺🇸 26 [S级] 11.2MB/s 266ms
+  - 🇺🇸 27 [S级] 38.7MB/s 266ms
+  - 🇺🇸 28 [S级] 16.2MB/s 268ms
+  - 🇺🇸 29 [S级] 12.6MB/s 270ms
+  - 🇺🇸 30 [S级] 13.5MB/s 276ms
+  - 🇺🇸 31 [S级] 8.9MB/s 282ms
+  - 🇺🇸 32 [S级] 40.4MB/s 289ms
+  - 🇺🇸 33 [S级] 12.3MB/s 293ms
+  - 🇺🇸 34 [S级] 64.2MB/s 296ms
+  - 🇺🇸 35 [S级] 12.9MB/s 306ms
+  - 🇺🇸 36 [S级] 23.0MB/s 306ms
+  - 🇺🇸 37 [S级] 5.2MB/s 314ms
+  - 🇺🇸 38 [S级] 28.9MB/s 272ms
+  - 🇺🇸 39 [S级] 9.8MB/s 329ms
+  - 🇺🇸 40 [S级] 12.6MB/s 329ms
+  - 🇺🇸 41 [S级] 12.3MB/s 329ms
+  - 🇺🇸 42 [S级] 12.6MB/s 340ms
+  - 🇺🇸 43 [S级] 16.0MB/s 290ms
+  - 🇺🇸 44 [S级] 14.5MB/s 338ms
+  - 🇺🇸 45 [S级] 7.7MB/s 343ms
+  - 🇺🇸 46 [S级] 15.1MB/s 346ms
+  - 🇺🇸 47 [S级] 12.7MB/s 353ms
+  - 🇺🇸 48 [S级] 13.1MB/s 352ms
+  - 🇺🇸 49 [S级] 9.9MB/s 358ms
+  - 🇺🇸 50 [S级] 7.0MB/s 358ms
+  - 🇺🇸 51 [S级] 19.7MB/s 358ms
+  - 🇺🇸 52 [S级] 7.1MB/s 366ms
+  - 🇺🇸 53 [S级] 9.1MB/s 345ms
+  - 🇺🇸 54 [S级] 18.5MB/s 127ms
+  - 🇺🇸 55 [S级] 17.0MB/s 372ms
+  - 🇺🇸 56 [S级] 6.9MB/s 371ms
+  - 🇺🇸 57 [S级] 18.1MB/s 371ms
+  - 🇺🇸 58 [S级] 13.6MB/s 370ms
+  - 🇺🇸 59 [S级] 16.3MB/s 374ms
+  - 🇺🇸 60 [S级] 8.2MB/s 375ms
+  - 🇺🇸 61 [S级] 17.3MB/s 375ms
+  - 🇺🇸 62 [S级] 16.0MB/s 378ms
+  - 🇬🇧 63 [S级] 6.4MB/s 378ms
+  - 🇺🇸 64 [S级] 38.8MB/s 379ms
+  - 🇺🇸 65 [S级] 7.6MB/s 378ms
+  - 🇺🇸 66 [S级] 52.0MB/s 376ms
+  - 🇺🇸 67 [S级] 15.0MB/s 380ms
+  - 🇺🇸 68 [S级] 13.3MB/s 381ms
+  - 🇺🇸 69 [S级] 21.0MB/s 380ms
+  - 🇺🇸 70 [S级] 13.1MB/s 385ms
+  - 🇺🇸 71 [S级] 7.0MB/s 387ms
+  - 🇺🇸 72 [S级] 11.4MB/s 390ms
+  - 🇺🇸 73 [S级] 19.9MB/s 399ms
+  - 🇺🇸 74 [S级] 9.1MB/s 399ms
+  - 🇺🇸 75 [S级] 11.0MB/s 302ms
+  - 🇨🇦 76 [S级] 23.0MB/s 222ms
+  - 🇺🇸 77 [S级] 4.6MB/s 361ms
+  - 🇳🇱 78 [S级] 4.6MB/s 382ms
+  - 🇺🇸 79 [S级] 17.9MB/s 300ms
+  - 🇺🇸 80 [S级] 16.8MB/s 279ms
+  - 🇺🇸 81 [S级] 4.3MB/s 303ms
+  - 🇺🇸 82 [S级] 19.1MB/s 304ms
+  - 🇩🇪 83 [S级] 4.4MB/s 388ms
+  - 🇺🇸 84 [S级] 4.2MB/s 342ms
+  - 🇺🇸 85 [S级] 3.5MB/s 207ms
+  - 🇳🇱 86 [S级] 4.6MB/s 343ms
+  - 🇺🇸 87 [S级] 3.1MB/s 197ms
+  - 🇺🇸 88 [S级] 3.1MB/s 248ms
+  - 🇺🇸 89 [S级] 3.1MB/s 312ms
+  - 🇺🇸 90 [S级] 3.2MB/s 384ms
 rules:
 - MATCH,PROXIES
