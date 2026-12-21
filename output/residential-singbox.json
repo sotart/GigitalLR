@@ -4,60 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇺🇸 01 [家宽级] 9.7MB/s 210ms",
-      "server": "saas.sin.fan",
-      "server_port": 443,
-      "uuid": "649781be-b5c8-431d-ba29-b535542d102c",
-      "tls": {
-        "enabled": true,
-        "server_name": "8a4cf836.ys1.ccwu.cc",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "8a4cf836.ys1.ccwu.cc"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 02 [家宽级] 3.2MB/s 1955ms",
-      "server": "87.82.61.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 03 [家宽级] 2.4MB/s 705ms",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "trojan",
-      "tag": "🇹🇼 04 [家宽级] 2.3MB/s 874ms",
+      "tag": "🇹🇼 01 [家宽级] 4.3MB/s 1139ms",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -68,34 +16,51 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇧 02 [家宽级] 4.1MB/s 4887ms",
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇹🇷 05 [家宽级] 1.5MB/s 3927ms",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+      "tag": "🇻🇳 03 [家宽级] 1.7MB/s 1026ms",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 01 [家宽级] 9.7MB/s 210ms",
-        "🇬🇧 02 [家宽级] 3.2MB/s 1955ms",
-        "🇻🇳 03 [家宽级] 2.4MB/s 705ms",
-        "🇹🇼 04 [家宽级] 2.3MB/s 874ms",
-        "🇹🇷 05 [家宽级] 1.5MB/s 3927ms"
+        "🇹🇼 01 [家宽级] 4.3MB/s 1139ms",
+        "🇬🇧 02 [家宽级] 4.1MB/s 4887ms",
+        "🇻🇳 03 [家宽级] 1.7MB/s 1026ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 01 [家宽级] 9.7MB/s 210ms",
-        "🇬🇧 02 [家宽级] 3.2MB/s 1955ms",
-        "🇻🇳 03 [家宽级] 2.4MB/s 705ms",
-        "🇹🇼 04 [家宽级] 2.3MB/s 874ms",
-        "🇹🇷 05 [家宽级] 1.5MB/s 3927ms"
+        "🇹🇼 01 [家宽级] 4.3MB/s 1139ms",
+        "🇬🇧 02 [家宽级] 4.1MB/s 4887ms",
+        "🇻🇳 03 [家宽级] 1.7MB/s 1026ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
