@@ -4,20 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇹🇼 01 [家宽级] 2.9MB/s 1273ms",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇼 02 [家宽级] 0.1MB/s 1095ms",
+      "tag": "🇹🇼 01 [家宽级] 65.5MB/s 1144ms",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -37,20 +25,32 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 02 [家宽级] 6.0MB/s 1254ms",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 01 [家宽级] 2.9MB/s 1273ms",
-        "🇹🇼 02 [家宽级] 0.1MB/s 1095ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 1144ms",
+        "🇹🇼 02 [家宽级] 6.0MB/s 1254ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 01 [家宽级] 2.9MB/s 1273ms",
-        "🇹🇼 02 [家宽级] 0.1MB/s 1095ms"
+        "🇹🇼 01 [家宽级] 65.5MB/s 1144ms",
+        "🇹🇼 02 [家宽级] 6.0MB/s 1254ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
