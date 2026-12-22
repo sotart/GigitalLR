@@ -4,28 +4,14 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 64.2MB/s 1563ms
-  server: 154.9.247.40
-  port: 443
+- name: 🇬🇧 01 [家宽级] 3.3MB/s 527ms
+  server: 87.82.61.108
+  port: 19999
   udp: true
-  type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇼 02 [家宽级] 4.0MB/s 1023ms
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇬🇧 03 [家宽级] 3.7MB/s 4568ms
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 02 [家宽级] 3.2MB/s 4870ms
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -38,30 +24,91 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇻🇳 04 [家宽级] 2.2MB/s 1019ms
+- name: 🇹🇼 03 [家宽级] 2.6MB/s 888ms
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+- name: 🇭🇰 04 [家宽级] 2.4MB/s 1462ms
+  server: f01.fzvip1.com
+  port: 27120
+  udp: true
+  type: trojan
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇰🇷 05 [家宽级] 2.1MB/s 1183ms
+  server: f01.fzvip1.com
+  port: 27190
+  udp: true
+  type: trojan
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇹🇷 06 [家宽级] 2.0MB/s 1663ms
+  server: 206.1.96.242
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+- name: 🇻🇳 07 [家宽级] 0.6MB/s 737ms
   server: 123.31.38.177
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 08 [家宽级] 0.1MB/s 660ms
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇹🇷 09 [家宽级] 0.4MB/s 6448ms
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 64.2MB/s 1563ms
-  - 🇹🇼 02 [家宽级] 4.0MB/s 1023ms
-  - 🇬🇧 03 [家宽级] 3.7MB/s 4568ms
-  - 🇻🇳 04 [家宽级] 2.2MB/s 1019ms
+  - 🇬🇧 01 [家宽级] 3.3MB/s 527ms
+  - 🇬🇧 02 [家宽级] 3.2MB/s 4870ms
+  - 🇹🇼 03 [家宽级] 2.6MB/s 888ms
+  - 🇭🇰 04 [家宽级] 2.4MB/s 1462ms
+  - 🇰🇷 05 [家宽级] 2.1MB/s 1183ms
+  - 🇹🇷 06 [家宽级] 2.0MB/s 1663ms
+  - 🇻🇳 07 [家宽级] 0.6MB/s 737ms
+  - 🇹🇼 08 [家宽级] 0.1MB/s 660ms
+  - 🇹🇷 09 [家宽级] 0.4MB/s 6448ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 64.2MB/s 1563ms
-  - 🇹🇼 02 [家宽级] 4.0MB/s 1023ms
-  - 🇬🇧 03 [家宽级] 3.7MB/s 4568ms
-  - 🇻🇳 04 [家宽级] 2.2MB/s 1019ms
+  - 🇬🇧 01 [家宽级] 3.3MB/s 527ms
+  - 🇬🇧 02 [家宽级] 3.2MB/s 4870ms
+  - 🇹🇼 03 [家宽级] 2.6MB/s 888ms
+  - 🇭🇰 04 [家宽级] 2.4MB/s 1462ms
+  - 🇰🇷 05 [家宽级] 2.1MB/s 1183ms
+  - 🇹🇷 06 [家宽级] 2.0MB/s 1663ms
+  - 🇻🇳 07 [家宽级] 0.6MB/s 737ms
+  - 🇹🇼 08 [家宽级] 0.1MB/s 660ms
+  - 🇹🇷 09 [家宽级] 0.4MB/s 6448ms
 rules:
 - MATCH,PROXIES
