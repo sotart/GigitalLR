@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 01 [家宽级] 19.2MB/s 653ms",
+      "tag": "🇬🇧 01 [家宽级] 2.3MB/s 1609ms",
       "server": "87.82.61.108",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,7 +13,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 02 [家宽级] 65.5MB/s 3962ms",
+      "tag": "🇬🇧 02 [家宽级] 2.0MB/s 3295ms",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -37,16 +37,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 01 [家宽级] 19.2MB/s 653ms",
-        "🇬🇧 02 [家宽级] 65.5MB/s 3962ms"
+        "🇬🇧 01 [家宽级] 2.3MB/s 1609ms",
+        "🇬🇧 02 [家宽级] 2.0MB/s 3295ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 01 [家宽级] 19.2MB/s 653ms",
-        "🇬🇧 02 [家宽级] 65.5MB/s 3962ms"
+        "🇬🇧 01 [家宽级] 2.3MB/s 1609ms",
+        "🇬🇧 02 [家宽级] 2.0MB/s 3295ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
