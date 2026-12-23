@@ -4,42 +4,14 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 01 [家宽级] 4.2MB/s 14474ms
-  server: 154.9.247.40
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇼 02 [家宽级] 3.2MB/s 1058ms
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇻🇳 03 [家宽级] 2.5MB/s 1036ms
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 04 [家宽级] 2.3MB/s 1609ms
+- name: 🇬🇧 01 [家宽级] 3.5MB/s 1217ms
   server: 87.82.61.108
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 05 [家宽级] 2.0MB/s 3295ms
+- name: 🇬🇧 02 [家宽级] 3.5MB/s 5644ms
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -51,26 +23,54 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇼 03 [家宽级] 2.4MB/s 971ms
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+- name: 🇯🇵 04 [家宽级] 2.2MB/s 1758ms
+  server: 216.144.233.50
+  port: 23103
+  udp: true
+  type: vless
+  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
+    short-id: 68fe8b46be07cec2
+  servername: www.bing.com
   client-fingerprint: chrome
+- name: 🇻🇳 05 [家宽级] 0.4MB/s 2993ms
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 01 [家宽级] 4.2MB/s 14474ms
-  - 🇹🇼 02 [家宽级] 3.2MB/s 1058ms
-  - 🇻🇳 03 [家宽级] 2.5MB/s 1036ms
-  - 🇬🇧 04 [家宽级] 2.3MB/s 1609ms
-  - 🇬🇧 05 [家宽级] 2.0MB/s 3295ms
+  - 🇬🇧 01 [家宽级] 3.5MB/s 1217ms
+  - 🇬🇧 02 [家宽级] 3.5MB/s 5644ms
+  - 🇹🇼 03 [家宽级] 2.4MB/s 971ms
+  - 🇯🇵 04 [家宽级] 2.2MB/s 1758ms
+  - 🇻🇳 05 [家宽级] 0.4MB/s 2993ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 01 [家宽级] 4.2MB/s 14474ms
-  - 🇹🇼 02 [家宽级] 3.2MB/s 1058ms
-  - 🇻🇳 03 [家宽级] 2.5MB/s 1036ms
-  - 🇬🇧 04 [家宽级] 2.3MB/s 1609ms
-  - 🇬🇧 05 [家宽级] 2.0MB/s 3295ms
+  - 🇬🇧 01 [家宽级] 3.5MB/s 1217ms
+  - 🇬🇧 02 [家宽级] 3.5MB/s 5644ms
+  - 🇹🇼 03 [家宽级] 2.4MB/s 971ms
+  - 🇯🇵 04 [家宽级] 2.2MB/s 1758ms
+  - 🇻🇳 05 [家宽级] 0.4MB/s 2993ms
 rules:
 - MATCH,PROXIES
