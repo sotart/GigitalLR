@@ -5,36 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇼 01 [家宽级] 48.1MB/s 6253ms",
-      "server": "154.9.247.40",
-      "server_port": 443,
-      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
-          "short_id": "67e88077ab331caa"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 02 [家宽级] 3.1MB/s 1326ms",
-      "server": "87.82.61.108",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 03 [家宽级] 1.9MB/s 564ms",
+      "tag": "🇬🇧 01 [家宽级] 4.0MB/s 686ms",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -54,29 +25,16 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 04 [家宽级] 2.4MB/s 1643ms",
-      "server": "216.144.233.50",
-      "server_port": 23103,
-      "uuid": "1b777abb-e104-408e-b2a0-db3a38f433e4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw",
-          "short_id": "68fe8b46be07cec2"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇬🇧 02 [家宽级] 2.6MB/s 430ms",
+      "server": "87.82.61.108",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "trojan",
-      "tag": "🇹🇼 05 [家宽级] 1.4MB/s 1286ms",
+      "tag": "🇹🇼 03 [家宽级] 3.1MB/s 882ms",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -88,7 +46,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇻🇳 06 [家宽级] 1.3MB/s 979ms",
+      "tag": "🇻🇳 04 [家宽级] 1.5MB/s 938ms",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -99,24 +57,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 01 [家宽级] 48.1MB/s 6253ms",
-        "🇬🇧 02 [家宽级] 3.1MB/s 1326ms",
-        "🇬🇧 03 [家宽级] 1.9MB/s 564ms",
-        "🇯🇵 04 [家宽级] 2.4MB/s 1643ms",
-        "🇹🇼 05 [家宽级] 1.4MB/s 1286ms",
-        "🇻🇳 06 [家宽级] 1.3MB/s 979ms"
+        "🇬🇧 01 [家宽级] 4.0MB/s 686ms",
+        "🇬🇧 02 [家宽级] 2.6MB/s 430ms",
+        "🇹🇼 03 [家宽级] 3.1MB/s 882ms",
+        "🇻🇳 04 [家宽级] 1.5MB/s 938ms"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 01 [家宽级] 48.1MB/s 6253ms",
-        "🇬🇧 02 [家宽级] 3.1MB/s 1326ms",
-        "🇬🇧 03 [家宽级] 1.9MB/s 564ms",
-        "🇯🇵 04 [家宽级] 2.4MB/s 1643ms",
-        "🇹🇼 05 [家宽级] 1.4MB/s 1286ms",
-        "🇻🇳 06 [家宽级] 1.3MB/s 979ms"
+        "🇬🇧 01 [家宽级] 4.0MB/s 686ms",
+        "🇬🇧 02 [家宽级] 2.6MB/s 430ms",
+        "🇹🇼 03 [家宽级] 3.1MB/s 882ms",
+        "🇻🇳 04 [家宽级] 1.5MB/s 938ms"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
