@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 01 [家宽级] 6.2MB/s 493ms
+- name: 🇬🇧 01 [家宽级] 6.0MB/s 397ms
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -16,8 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 02 [家宽级] 4.6MB/s 410ms
+  client-fingerprint: random
+- name: 🇬🇧 02 [家宽级] 6.6MB/s 456ms
   server: 87.82.61.108
   port: 19999
   udp: true
@@ -29,14 +29,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 01 [家宽级] 6.2MB/s 493ms
-  - 🇬🇧 02 [家宽级] 4.6MB/s 410ms
+  - 🇬🇧 01 [家宽级] 6.0MB/s 397ms
+  - 🇬🇧 02 [家宽级] 6.6MB/s 456ms
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 01 [家宽级] 6.2MB/s 493ms
-  - 🇬🇧 02 [家宽级] 4.6MB/s 410ms
+  - 🇬🇧 01 [家宽级] 6.0MB/s 397ms
+  - 🇬🇧 02 [家宽级] 6.6MB/s 456ms
 rules:
 - MATCH,PROXIES
